@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>NovaCoin – Top Crypto Picks Every 3 Days</title>
+<meta name="description" content="NovaCoin is a crypto project-analysis community. Live charts, new DEX launches and an automatically screened coin list every 3 days for VIP members. Not financial advice.">
+<meta property="og:type" content="website"><meta property="og:title" content="NovaCoin – Top Crypto Picks Every 3 Days">
+<meta property="og:description" content="Live charts, new DEX launches and an automatically screened coin list every 3 days. Not financial advice.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f59e0b'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23000'%3E%E2%97%86%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#050505;--cd:#0d0d0d;--bd:#1e1e1e;--tx:#f4f4f5;--mu:#8b8b93;--am:#f59e0b;--am2:#d97706;--gr:#22c55e;--rd:#ef4444}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.tick{background:#000;border-bottom:1px solid var(--bd);overflow:hidden;white-space:nowrap;font-size:13px;padding:8px 0}
+.tick div{display:inline-block;animation:mv 40s linear infinite}
+.tick span{margin:0 18px}
+@keyframes mv{to{transform:translateX(-50%)}}
+nav{position:sticky;top:0;z-index:40;background:#050505ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+.nv{max-width:1180px;margin:auto;display:flex;align-items:center;gap:22px;padding:14px 20px}
+.lg{font-weight:800;font-size:19px;display:flex;align-items:center;gap:9px}
+.lg i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--am),var(--am2));display:flex;align-items:center;justify-content:center;font-style:normal;color:#000;font-size:15px}
+.lg b{color:var(--am)}
+.lk{display:flex;gap:24px;margin:0 auto;font-size:14px;color:#c9c9cf}
+.lk a:hover{color:var(--am)}
+.btn{border:0;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;transition:.2s}
+.bp{background:linear-gradient(180deg,var(--am),var(--am2));color:#000;box-shadow:0 4px 22px #f59e0b44}
+.bp:hover{transform:translateY(-1px)}
+.bw{background:#12100a;color:var(--am);border:1px solid #f59e0b77}
+.bw:hover{background:#1c1608}
+.bg{background:#111;color:var(--tx);border:1px solid var(--bd)}
+.bm{display:none;background:#111;border:1px solid var(--bd);color:var(--tx);border-radius:8px;width:40px;height:40px;font-size:18px}
+section{max-width:1180px;margin:auto;padding:70px 20px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:60px;position:relative}
+.hero:before{content:"";position:absolute;left:-10%;top:0;width:520px;height:520px;background:radial-gradient(circle,#f59e0b22,transparent 65%);z-index:-1}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #14532d;background:#06190e;color:#4ade80;border-radius:30px;padding:6px 14px;font-size:13px}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:#22c55e}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.08;margin:18px 0;letter-spacing:-1.5px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#fbbf24,#d97706);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mu);font-size:17px;max-width:520px}
+.st{display:flex;gap:30px;margin:28px 0;flex-wrap:wrap}
+.st b{display:block;font-size:26px}.st span{color:var(--mu);font-size:13px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.pc{background:linear-gradient(180deg,#101010,#080808);border:1px solid var(--bd);border-radius:20px;padding:20px}
+.pc .t{display:flex;justify-content:space-between;align-items:center}
+.up{color:var(--gr)}.dn{color:var(--rd)}
+.tag{background:#06190e;color:#4ade80;border-radius:20px;padding:4px 10px;font-size:12px}
+.bal{font-size:34px;font-weight:700;margin:14px 0 8px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.mini div{background:#0a0a0a;border:1px solid var(--bd);border-radius:12px;padding:12px;text-align:center}
+.mini b{display:block;font-size:17px}.mini span{font-size:12px;color:var(--mu)}
+h2{font-size:clamp(26px,3.5vw,38px);letter-spacing:-.8px;margin-bottom:8px}
+.sec-s{color:var(--mu);margin-bottom:28px}
+.ch{background:var(--cd);border:1px solid var(--bd);border-radius:20px;padding:18px}
+.bar{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.grp{display:flex;gap:6px;flex-wrap:wrap}
+.grp button{background:#111;border:1px solid var(--bd);color:#c9c9cf;border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer}
+.grp button.on{background:var(--am);color:#000;border-color:var(--am);font-weight:700}
+select{background:#111;color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px 10px;font-size:14px}
+.ch{overflow:hidden;position:relative}#tvc{position:relative;overflow:hidden;contain:layout paint;border-radius:12px;height:480px;width:100%}@media(max-width:860px){#tvc{height:420px}}
+#cv{width:100%;height:380px;display:block;background:#080808;border-radius:12px}
+.pr{display:flex;gap:14px;align-items:baseline;margin-bottom:8px;flex-wrap:wrap}
+.pr b{font-size:26px}
+.tw{overflow-x:auto;background:var(--cd);border:1px solid var(--bd);border-radius:20px;padding:6px 14px}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+th{color:var(--mu);font-weight:600;font-size:12px;text-align:right;padding:12px 8px}
+td{padding:12px 8px;text-align:right;border-top:1px solid var(--bd)}
+th:first-child,td:first-child{text-align:left}
+tr.r{cursor:pointer}tr.r:hover{background:#121212}
+.cn{display:flex;align-items:center;gap:10px;font-weight:600}
+.cn img{width:26px;height:26px;border-radius:50%}
+.cn small{color:var(--mu);font-weight:400}
+.vip{background:linear-gradient(180deg,#14100a,#0a0a0a);border:1px solid #f59e0b44;border-radius:22px;padding:28px}
+.vh{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.cd{display:flex;gap:10px}
+.cd div{background:#0a0a0a;border:1px solid var(--bd);border-radius:10px;padding:8px 12px;text-align:center;min-width:56px}
+.cd b{font-size:20px;display:block;color:var(--am)}.cd span{font-size:11px;color:var(--mu)}
+.pk{position:relative}
+.pk table{min-width:480px}
+.lock .pk-in{filter:blur(7px);user-select:none;pointer-events:none}
+.ov{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:10px}
+.lock .ov{display:flex}
+.price{font-size:44px;font-weight:800;color:var(--am)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fc{background:var(--cd);border:1px solid var(--bd);border-radius:18px;padding:22px}
+.fc .ic{width:42px;height:42px;border-radius:11px;background:#1c1406;color:var(--am);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:12px}
+.fc p{color:var(--mu);font-size:14px}
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:var(--cd);border:1px solid var(--bd);border-radius:22px;padding:30px}
+.pj .vis{height:240px;border-radius:16px;background:radial-gradient(circle at 30% 30%,#f59e0b55,transparent 60%),linear-gradient(135deg,#1a1205,#050505);border:1px solid #f59e0b33;display:flex;align-items:center;justify-content:center;font-size:60px}
+.cts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cts input,.cts textarea,.mb input{width:100%;background:#0a0a0a;border:1px solid var(--bd);border-radius:10px;padding:13px;color:var(--tx);font-size:15px;margin-bottom:10px;font-family:inherit}
+.cts textarea{height:120px;resize:vertical}
+footer{border-top:1px solid var(--bd);padding:30px 20px;text-align:center;color:var(--mu);font-size:12px}
+footer p{max-width:820px;margin:8px auto}
+.md{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+.md.on{display:flex}
+.mb{background:#0d0d0d;border:1px solid var(--bd);border-radius:20px;padding:24px;width:100%;max-width:430px;max-height:90vh;overflow:auto}
+.mb h3{margin-bottom:6px;font-size:22px}
+.ad{background:#0a0a0a;border:1px dashed #f59e0b66;border-radius:10px;padding:12px;font-size:13px;word-break:break-all;margin:10px 0;color:var(--am)}
+.ms{font-size:13px;margin-top:8px;min-height:18px}
+@media(max-width:860px){
+.lk{position:fixed;top:105px;left:0;right:0;background:#0a0a0a;flex-direction:column;padding:16px 22px;gap:14px;border-bottom:1px solid var(--bd);display:none;margin:0}
+.lk.on{display:flex}.bm{display:block;margin-left:auto}
+.nv{gap:10px;padding:12px 14px}.nv .btn{padding:9px 11px;font-size:13px}.nv .hv{display:none}
+.hero,.pj,.cts,.g3{grid-template-columns:1fr}
+section{padding:46px 16px}.hero{padding-top:36px}
+#cv{height:300px}.price{font-size:36px}
+}
+.pn{position:fixed;top:66px;right:20px;width:350px;background:#0d0d0d;border:1px solid #f59e0b55;border-radius:16px;padding:16px;z-index:60;display:none;box-shadow:0 20px 60px #000c;max-height:calc(100vh - 90px);overflow:auto}
+.pn.on{display:block}
+.pt{font-weight:700;margin-bottom:8px}
+.wo{display:block;width:100%;text-align:left;background:#111;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:11px 13px;margin-bottom:7px;font-size:14px;cursor:pointer}.wo:hover{border-color:var(--am)}
+.dv{text-align:center;margin:12px 0;color:var(--mu);font-size:12px;position:relative}.dv:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--bd)}.dv span{background:#0d0d0d;padding:0 10px;position:relative}
+.tb2{display:flex;gap:6px;margin-bottom:8px}.tb2 button{flex:1;background:#111;border:1px solid var(--bd);color:#c9c9cf;border-radius:8px;padding:8px;cursor:pointer}.tb2 button.on{background:var(--am);color:#000;font-weight:700}
+.pn input,.pn select{width:100%;background:#0a0a0a;border:1px solid var(--bd);border-radius:10px;padding:11px;color:var(--tx);font-size:14px;margin-bottom:8px}
+#sp{display:none}#sp.on{display:block}
+.ab{position:relative;overflow:hidden;border-radius:24px;border:1px solid #1d3a3a;background:#050b0d;padding:46px 34px;isolation:isolate}
+.ab:before,.ab:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(70px);opacity:.5;z-index:-1;animation:fl 9s ease-in-out infinite alternate}
+.ab:before{background:#22d3a0;left:-90px;top:-130px}.ab:after{background:#38bdf8;right:-90px;bottom:-150px;animation-delay:-4s}
+@keyframes fl{to{transform:translate(130px,60px) scale(1.25)}}
+.ab p{color:#c4d6d6;max-width:680px;margin-bottom:18px}
+.chp{display:flex;gap:10px;flex-wrap:wrap}.chp span{border:1px solid #2dd4bf55;background:#04141488;color:#7ff0dc;border-radius:30px;padding:7px 14px;font-size:13px}
+.al{background:#0a0a0a;border:1px solid #f59e0b33;border-radius:14px;padding:14px;margin-bottom:16px}
+.ah{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}.ah .btn{margin-left:auto;padding:7px 12px;font-size:12px}
+.bell{display:inline-block;animation:rg 1.8s infinite;transform-origin:top center}
+@keyframes rg{0%,50%,100%{transform:rotate(0)}10%{transform:rotate(14deg)}20%{transform:rotate(-12deg)}30%{transform:rotate(8deg)}40%{transform:rotate(-5deg)}}
+.liv{background:#ef4444;color:#fff;border-radius:6px;padding:2px 7px;font-size:11px;font-weight:700;animation:pl 1.4s infinite}
+@keyframes pl{50%{opacity:.4}}
+.ai{display:flex;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--bd);font-size:14px;flex-wrap:wrap}.ai em{margin-left:auto;color:var(--mu);font-size:12px;font-style:normal}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--am);animation:rp 1.6s infinite}
+@keyframes rp{0%{box-shadow:0 0 0 0 #f59e0b99}100%{box-shadow:0 0 0 10px #f59e0b00}}
+.bl{filter:blur(5px);user-select:none}
+.toast{position:fixed;left:16px;bottom:16px;background:#14100a;border:1px solid var(--am);border-radius:12px;padding:12px 16px;z-index:80;max-width:300px;font-size:14px;cursor:pointer;transform:translateY(160%);transition:.5s;box-shadow:0 10px 40px #000a}.toast.on{transform:none}
+.chb{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(180deg,var(--am),var(--am2));font-size:24px;cursor:pointer;z-index:70;box-shadow:0 6px 24px #f59e0b66}
+.chat{position:fixed;right:18px;bottom:86px;width:340px;max-width:calc(100vw - 36px);height:460px;max-height:calc(100vh - 110px);background:#0d0d0d;border:1px solid var(--bd);border-radius:16px;z-index:70;display:none;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px #000c}.chat.on{display:flex}
+.chh{display:flex;justify-content:space-between;padding:14px;background:#14100a;border-bottom:1px solid var(--bd)}.chh span{cursor:pointer}
+.chm{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.mg{max-width:85%;padding:9px 12px;border-radius:12px;font-size:14px}.mg.b{background:#181818;align-self:flex-start}.mg.u{background:var(--am);color:#000;align-self:flex-end}
+.chq{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 8px}.chq button{background:#111;border:1px solid #f59e0b55;color:var(--am);border-radius:20px;padding:5px 10px;font-size:12px;cursor:pointer}
+.chi{display:flex;gap:6px;padding:10px;border-top:1px solid var(--bd)}.chi input{flex:1;min-width:0;background:#0a0a0a;border:1px solid var(--bd);border-radius:10px;padding:10px;color:var(--tx);font-size:14px}.chi button{background:var(--am);border:0;border-radius:10px;padding:0 14px;cursor:pointer}
+@media(max-width:860px){.pn{left:10px;right:10px;width:auto;top:64px}.ab{padding:30px 20px}.lk{position:absolute;top:100%}.fg{grid-template-columns:1fr 1fr}.pv{grid-template-columns:1fr}}
+section{scroll-margin-top:70px}.lk{gap:18px;font-size:13.5px}
+.sf input,.sf select{width:100%;background:#0a0a0a;border:1px solid var(--bd);border-radius:10px;padding:12px;color:var(--tx);font-size:15px;margin-bottom:10px}
+#spb{display:none}#spb.on{display:block}
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}.pv>div{background:#0a0a0a;border:1px solid #f59e0b33;border-radius:14px;padding:14px}
+.fg{max-width:1180px;margin:0 auto 24px;display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:24px;text-align:left}
+.fg b{display:block;color:var(--tx);font-size:14px;margin-bottom:8px}.fg a{display:block;color:var(--mu);font-size:13px;margin-bottom:6px}.fg a:hover{color:var(--am)}.fg p{font-size:13px;margin:0}
+.rt{display:inline-flex;align-items:center;gap:14px;margin-top:22px;background:#0d0d0d;border:1px solid var(--bd);border-radius:14px;padding:12px 18px}
+.rt .sc{font-size:30px;font-weight:800;line-height:1}
+.rt .stars{font-size:20px;letter-spacing:2px;background:linear-gradient(90deg,var(--am) 90%,#3a3a3a 90%);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.rt small{display:block;color:var(--mu);font-size:12px;margin-top:3px}
+.wo{display:flex;align-items:center;gap:12px}.wo svg{flex:none}
+.nv .su-n{padding:13px 28px;font-size:15px;font-weight:800}
+.cn .av{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--am),var(--am2));color:#000;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex:none}
+@media(max-width:860px){.nv{gap:8px}.nv .su-n{padding:10px 16px;font-size:14px}.nv #wb{padding:9px 10px;font-size:12.5px}}
+@keyframes nf{from{background:#f59e0b55}to{background:transparent}}tr.nw{animation:nf 3.5s ease-out}
+.ofr{background:linear-gradient(90deg,#78350f,#b45309,#78350f);color:#fff;overflow:hidden;white-space:nowrap;font-size:13px;font-weight:700;padding:8px 0}
+.ofr div{display:inline-block;animation:mv 28s linear infinite}
+.ofr span{margin:0 26px}
+.ofr b.oc{background:#000;color:#fbbf24;border-radius:6px;padding:1px 7px}
+/* ---- Nova chat (animated) ---- */
+.chb{width:62px;height:62px;padding:0;display:grid;place-items:center;font-size:0;background:linear-gradient(145deg,#fbbf24,#d97706);box-shadow:0 8px 28px #f59e0b66;animation:nvf 3.2s ease-in-out infinite;transition:transform .2s}
+.chb:hover{transform:scale(1.08) rotate(-4deg)}
+.chb:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #f59e0b;animation:nvr 2.4s ease-out infinite;pointer-events:none}
+.chb svg{animation:nvw 6s ease-in-out infinite;transform-origin:50% 90%}
+.chb.open{animation:none}.chb.open:after{display:none}
+.chb .bdg{position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;border-radius:10px;background:#ef4444;color:#fff;font:700 11px/20px system-ui;text-align:center;text-decoration:none;box-shadow:0 0 0 3px #050505;animation:nvp 1.6s infinite}
+.ey{transform-box:fill-box;transform-origin:center;animation:nvb 4.5s infinite}.an{animation:nvg 1.8s ease-in-out infinite}
+@keyframes nvf{50%{transform:translateY(-5px)}}
+@keyframes nvr{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.55);opacity:0}}
+@keyframes nvw{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-10deg)}92%{transform:rotate(9deg)}95%{transform:rotate(-6deg)}}
+@keyframes nvb{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes nvg{50%{opacity:.25}}@keyframes nvp{50%{transform:scale(1.2)}}
+.nb{position:fixed;right:18px;bottom:92px;z-index:71;max-width:240px;display:none;align-items:flex-start;gap:8px;background:#14100a;border:1px solid var(--am);border-radius:16px 16px 4px 16px;padding:11px 12px 11px 14px;font-size:14px;cursor:pointer;box-shadow:0 12px 36px #000c,0 0 24px #f59e0b33}
+.nb.on{display:flex;animation:nvi .55s cubic-bezier(.2,1.4,.4,1)}.nb i{font-style:normal;color:var(--mu);font-size:12px;padding:0 2px;margin-left:auto}.nb b{color:var(--am)}
+@keyframes nvi{0%{transform:translateY(14px) scale(.7);opacity:0}100%{transform:none;opacity:1}}
+.chat{border-radius:20px;border-color:#f59e0b44;box-shadow:0 24px 70px #000d,0 0 40px #f59e0b22;transform-origin:bottom right}
+.chat.on{animation:nvo .35s cubic-bezier(.2,1.25,.4,1)}
+@keyframes nvo{0%{transform:scale(.6) translateY(30px);opacity:0}100%{transform:none;opacity:1}}
+.chh{align-items:center;gap:11px;padding:12px 14px;background:linear-gradient(120deg,#2a1d05,#14100a 60%);border-bottom:1px solid #f59e0b33;justify-content:flex-start}
+.chh>span{margin-left:auto;cursor:pointer;color:var(--mu);width:28px;height:28px;display:grid;place-items:center;border-radius:50%}.chh>span:hover{background:#ffffff12;color:#fff}
+.chh .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#fbbf24,#d97706);display:grid;place-items:center;flex:none}
+.chh .ht b{display:block;font-size:16px}.chh .ht small{color:var(--mu);font-size:12px;display:flex;align-items:center;gap:6px}
+.od{width:8px;height:8px;border-radius:50%;background:#22c55e;display:inline-block;animation:rp 1.6s infinite}
+.chm{background:radial-gradient(circle at 85% 0,#f59e0b14,transparent 55%),#0a0a0a;padding:14px 12px;gap:10px;scroll-behavior:smooth}
+.mg{white-space:pre-line;line-height:1.45;animation:nvm .32s cubic-bezier(.2,1.2,.4,1);font-size:14px}
+.mg.b{background:#171717;border:1px solid #262626;border-radius:16px 16px 16px 4px}
+.mg.u{background:linear-gradient(145deg,#fbbf24,#d97706);border-radius:16px 16px 4px 16px;font-weight:600}
+@keyframes nvm{0%{transform:translateY(10px) scale(.92);opacity:0}100%{transform:none;opacity:1}}
+.mg.ty{display:flex;gap:5px;padding:13px 14px;width:62px}.mg.ty span{width:7px;height:7px;border-radius:50%;background:var(--am);animation:nvd 1.1s infinite}.mg.ty span:nth-child(2){animation-delay:.18s}.mg.ty span:nth-child(3){animation-delay:.36s}
+@keyframes nvd{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-6px);opacity:1}}
+.chq{padding:0 12px 10px;gap:7px;background:#0a0a0a}.chq button{animation:nvm .4s both;transition:.15s;font-weight:600}.chq button:hover{background:var(--am);color:#000;transform:translateY(-2px)}
+.chi{background:#0d0d0d}.chi input{border-radius:22px;padding:11px 14px}.chi button{width:42px;height:42px;padding:0;border-radius:50%;background:linear-gradient(145deg,#fbbf24,#d97706);transition:.2s}.chi button:hover{transform:rotate(-12deg) scale(1.08)}
+.cft{text-align:center;color:#666;font-size:11px;padding:0 0 8px;background:#0d0d0d}
+@media(max-width:860px){.nb{right:14px;bottom:90px}.chat{right:10px;left:10px;width:auto;max-width:none;bottom:86px}}
+@media(prefers-reduced-motion:reduce){.chb,.chb svg,.chb:after,.ey,.an,.nb.on,.chat.on,.mg,.mg.ty span,.chq button,.od,.bdg{animation:none!important}}
+
+.sc{max-width:1180px;margin:auto}
+.chk{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.chk select,.chk input{background:#0a0a0a;border:1px solid var(--bd);color:var(--tx);border-radius:10px;padding:11px 12px;font-size:14px}
+.chk input{flex:1;min-width:200px}
+.rs{display:grid;gap:8px;margin-top:10px}
+.rr{display:flex;justify-content:space-between;gap:10px;background:#0a0a0a;border:1px solid var(--bd);border-radius:10px;padding:10px 12px;font-size:14px}
+.rr b.g{color:var(--gr)}.rr b.w{color:var(--am)}.rr b.r{color:var(--rd)}
+.spg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.spc{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:16px;display:block}
+.spc small{color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.spc b{display:block;margin:6px 0 4px}.spc p{color:var(--mu);font-size:13px}
+.nr{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:11px 4px;border-top:1px solid var(--bd);font-size:14px}
+.nr:first-child{border-top:0}.nr i{width:10px;height:10px;border-radius:50%;background:var(--rd);box-shadow:0 0 8px var(--rd)}
+.nr small{display:block;color:var(--mu);font-size:12px}.nr em{font-style:normal;font-weight:700;color:var(--am);white-space:nowrap}
+.nr .lv{color:var(--rd)}.nr .sp{background:var(--am);color:#000;border-radius:6px;padding:1px 6px;font-size:10px;font-weight:800;margin-left:6px}
+.pf{color:var(--mu);font-size:12px;margin:2px 0 8px}
+.tx input{background:#0a0a0a;border:1px solid var(--bd);color:var(--tx);border-radius:10px;padding:10px;font-size:14px;width:100%}
+.txr{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-bottom:8px}
+.adslot{max-width:1180px;margin:18px auto;padding:0 20px;text-align:center;min-height:0}
+.adslot small{display:block;color:var(--mu);font-size:10px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{max-width:100vw}
+@media(max-width:860px){input,select,textarea{font-size:16px!important}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;letter-spacing:.2px}
+.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.btn:active{transform:translateY(0)}
+.btn:focus-visible{outline:2px solid var(--am);outline-offset:2px}
+.bd{background:#111;color:var(--tx);border:1px solid #f59e0b55}
+.db{display:grid;gap:10px;margin:14px 0}
+@media(max-width:640px){.nv{flex-wrap:wrap;gap:8px}.nv .btn{padding:8px 11px;font-size:13px}}
+.ic::before{content:"";width:17px;height:17px;flex:none;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.i-heart{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2020s-8-5-8-11a4%204%200%200%201%208-2%204%204%200%200%201%208%202c0%206-8%2011-8%2011z%27/%3E%3C/svg%3E")}
+.i-wallet{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M3%207h16a2%202%200%200%201%202%202v9a2%202%200%200%201-2%202H5a2%202%200%200%201-2-2V7zm0%200%2013-3v3M17%2014h.01%27/%3E%3C/svg%3E")}
+.i-crown{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M4%2018h16M4%2015%203%206l5%204%204-6%204%206%205-4-1%209z%27/%3E%3C/svg%3E")}
+.i-pay{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2012h14M13%206l6%206-6%206%27/%3E%3C/svg%3E")}
+.i-copy{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M9%209h11v11H9zM5%2015H4V4h11v1%27/%3E%3C/svg%3E")}
+.i-mail{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M3%206h18v12H3zM3%207l9%207%209-7%27/%3E%3C/svg%3E")}
+.i-chat{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M4%205h16v11H9l-5%204z%27/%3E%3C/svg%3E")}
+.nv .btn{border-radius:999px;box-shadow:none;font-weight:600}
+.nv{gap:10px}
+.db .btn{justify-content:flex-start;padding:14px 18px;border-radius:14px}
+@media(max-width:640px){.nv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px 14px}
+.nv .lg{grid-column:1/3}.nv .bm{grid-column:3;grid-row:1;justify-self:end;display:block}.nv .lk{grid-column:1/-1}
+.nv .su-n{display:none}.nv .btn{display:inline-flex;padding:8px 4px;font-size:12.5px;width:100%;min-width:0;overflow:hidden}.nv #wb{padding:8px 4px}}
+.nv .bd,.db .bp{background:linear-gradient(135deg,#8e3a9d,#5b1e73);color:#fff;border:0}
+.db{grid-template-columns:1fr 1fr}.db .btn{flex-direction:column;justify-content:center;gap:8px;padding:16px 8px;font-size:13px}
+.su-n.btn{background:#f59e0b;color:#111;border:0}
+@media(max-width:640px){.nv{grid-template-columns:1fr 1fr}.nv .lg{grid-column:1}.nv .bm{grid-column:2}.nv .su-n.btn{display:inline-flex;padding:8px 4px;font-size:12.5px}}
+html,body{max-width:100%;overflow-x:hidden}html{touch-action:pan-x pan-y;-webkit-text-size-adjust:100%}
+img,svg,canvas,video,iframe{max-width:100%}
+@media(max-width:860px){input,textarea,select{font-size:16px!important}}
+@media(min-width:861px){.nv{flex-wrap:wrap;row-gap:10px}.nv .lg{margin-right:auto}.nv .lk{order:10;width:100%;flex:0 0 100%;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin:0}.nv .lk a,.nv .btn{white-space:nowrap}.nv .hv{display:inline-flex}.nv .lk a[href="#signup"],.nv .lk a[onclick*="mv"]{display:none}}
+#tvc{height:auto!important;min-height:0!important}
+.dv{display:grid;grid-template-columns:1fr 340px;background:radial-gradient(circle at 40% 50%,#13205a,#070b24 70%);border-radius:12px;overflow:hidden}
+.fl{width:100%;height:100%;min-height:420px}.cd{display:grid;gap:10px;align-content:center;padding:12px;min-width:0}
+.dc{border:1px solid #38bdf855;background:#0b1233cc;border-radius:12px;padding:10px;color:#e5e7eb}
+.dc svg{width:100%;display:block}#dline{height:90px}#dbar{height:50px}
+.dh{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px}.dh em{font-style:normal;font-size:12px}
+.iv{display:flex;gap:4px;margin:8px 0}.iv button{flex:1;background:none;border:1px solid #ffffff22;color:#cbd5e1;border-radius:6px;padding:4px 0;font-size:12px}.iv button.on{background:#22d3ee;color:#04121f}
+.dn{display:flex;justify-content:space-around;text-align:center}.dn i{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;margin:0 auto 4px;font-style:normal}
+.dn i b{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#0b1233;font-size:13px}
+#dmsg{color:#94a3b8;font-size:11px}
+@media(max-width:700px){.dv{grid-template-columns:minmax(0,1fr)}.fl{height:170px;min-height:0}}
+.lg>:first-child{position:relative;overflow:visible!important}
+.lg>:first-child::after{content:"";position:absolute;width:38px;height:31px;left:-9px;top:-19px;transform:rotate(-14deg);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2052%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27r%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23ff4d4d%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23a30f1d%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20d%3D%27M9%2039C11%2022%2020%207%2034%205c11-1%2019%206%2023%2022l1%208-7-3c-2-8-5-12-8-13%203%206%205%2013%205%2020z%27%20fill%3D%27url%28%23r%29%27/%3E%3Cpath%20d%3D%27M36%2014c-6%206-9%2015-9%2025%27%20stroke%3D%27%237f0d17%27%20stroke-width%3D%271.5%27%20fill%3D%27none%27%20opacity%3D%27.5%27/%3E%3Cpath%20d%3D%27M6%2037c10-5%2033-5%2044%200%204%202%204%2010-1%2011-12-4-30-4-42%200-5-1-5-9-1-11z%27%20fill%3D%27%23fff%27%20stroke%3D%27%23d7dde8%27/%3E%3Ccircle%20cx%3D%2755%27%20cy%3D%2736%27%20r%3D%278%27%20fill%3D%27%23fff%27%20stroke%3D%27%23d7dde8%27/%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 2px 2px #0008)}
+.lf{position:relative;min-width:0}.lf .fl{position:absolute;inset:0;opacity:.45}
+.to{position:relative;height:100%;display:flex;flex-direction:column;gap:8px;padding:12px;min-height:420px;box-sizing:border-box;color:#e5e7eb}
+.tg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px}
+.tg button{border:1px solid #ffffff33;background:#0b1233;color:#94a3b8;border-radius:999px;padding:5px 12px}.tg button.on{border-color:#22c55e;color:#86efac}
+.tg label{display:flex;align-items:center;gap:6px;margin-left:auto}.tg input{width:110px;accent-color:#22c55e;padding:0}
+#ag{flex:1;width:100%;min-height:220px}#as{font-size:12px;background:#0b1233cc;border:1px solid #22c55e55;border-radius:8px;padding:8px}
+.gl{filter:drop-shadow(0 0 5px #22c55e)}.run{stroke-dasharray:3 97;animation:run 3s linear infinite}@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@media(max-width:700px){.to{min-height:360px}.tg label{margin-left:0}}
+.v3{background:radial-gradient(circle at 40% 50%,#13205a,#070b24 70%);border-radius:12px;padding:10px;color:#e5e7eb}
+.v3s{position:relative}.v3s canvas{position:absolute;inset:0;width:100%;height:100%}
+.v3b{position:relative;margin-left:48%;display:flex;flex-direction:column;gap:14px}
+.b3{border:1.5px solid var(--c);background:#0b1233e6;border-radius:14px;padding:10px;min-width:0;box-shadow:0 0 14px #0006}
+.b3 h4{margin:0 0 6px;font-size:13px}.b3 h4 em{font-style:normal;font-size:12px}.b3 svg{display:block;width:100%;height:60px}
+.b3 small{display:block;color:#94a3b8;font-size:11px;margin-top:4px}
+.b3 label{display:flex;align-items:center;gap:6px;font-size:12px;margin-top:6px}.b3 input{flex:1;min-width:0;padding:0;accent-color:#2dd4bf}
+.bs{display:flex;justify-content:space-between}.bs b{font-size:22px;color:#22c55e}.bs div+div{text-align:right}.bs div+div b{color:#ef4444}
+.br{height:8px;background:#ef4444;border-radius:9px;overflow:hidden;margin-top:6px}.br i{display:block;height:100%;width:50%;background:#22c55e}
+@media(max-width:700px){.v3b{margin-left:38%}.bs b{font-size:18px}}
+#tvc,.v3,.v3s,.v3b{min-width:0;max-width:100%;box-sizing:border-box}.v3b{max-width:none}@media(max-width:700px){.v3b{width:auto}}.b3 label b{font-size:12px}.b3 input{width:100%;margin:0}
+#cnd{display:block;width:100%;height:230px;margin:8px 0 14px;border:1px solid #38bdf855;border-radius:12px;background:#070b20}
+.src{position:absolute;left:0;top:50%;transform:translateY(-50%);width:26%;max-width:180px;box-sizing:border-box;border:1.5px solid #38bdf8;background:#0b1233;border-radius:14px;padding:14px 6px;text-align:center;box-shadow:0 0 18px #38bdf855}
+.src b{display:block;font-size:17px}.src span{display:block;font-size:12px;margin:4px 0;overflow-wrap:anywhere}.src small{color:#22c55e;font-size:10px}
+.v3b{gap:10px}
+.b3{border-width:1px;border-radius:12px;padding:8px 12px;background:linear-gradient(145deg,color-mix(in srgb,var(--c) 16%,#0b1233),#0b1233 60%);box-shadow:inset 3px 0 0 var(--c),0 6px 18px #0007}
+.b3 h4{margin:0 0 4px;font-size:11px;letter-spacing:.4px;color:#cbd5e1}.b3 svg{height:38px}.b3 small{font-size:10px;margin-top:3px}
+.bs b{font-size:17px}.br{height:5px;margin-top:4px}
+@media(min-width:861px){.v3b{margin-left:58%}}
+@media(max-width:700px){.b3{padding:7px 9px}.bs b{font-size:15px}}
+#signup{position:relative;overflow:hidden;isolation:isolate;border-radius:22px}
+#signup::before,#signup::after,.lg::before{content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(55px);opacity:.45}
+#signup::before{width:260px;height:260px;left:-60px;top:10%;background:#f59e0b;animation:drift 9s ease-in-out infinite alternate}
+#signup::after{width:280px;height:280px;right:-70px;bottom:5%;background:#8e3a9d;animation:drift 11s ease-in-out infinite alternate-reverse}
+.lg{position:relative;isolation:isolate}.lg::before{width:150px;height:60px;left:0;top:-8px;border-radius:40%;background:#f59e0b;opacity:.3;animation:drift 8s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(60px,30px) scale(1.3)}}
+.lg::before{filter:blur(28px)!important}
+body::after{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 30%,#f59e0b22,transparent 30%),radial-gradient(circle at 80% 60%,#8e3a9d2b,transparent 32%),radial-gradient(circle at 50% 90%,#22d3ee1c,transparent 30%);animation:sway 18s ease-in-out infinite alternate}
+@keyframes sway{to{transform:translate(8%,-6%) rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){#signup::before,#signup::after,.lg::before,body::after{animation:none}}
+/* ===== nav: name separate, buttons in one animated card ===== */
+.lg::before{display:none!important}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@property --x{syntax:"<percentage>";inherits:false;initial-value:0%}
+.nvc{position:relative;isolation:isolate;display:flex;align-items:center;gap:8px;padding:7px;border-radius:22px;background:linear-gradient(135deg,#17171f,#0c0c11)}
+.nvc::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;z-index:-1;pointer-events:none;
+ background:conic-gradient(from var(--a),#fde68a,#a5f3fc,#ddd6fe,#fbcfe8,#bbf7d0,#fde68a);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+ animation:nvspin 5s linear infinite}
+.nvc::after{content:"";position:absolute;inset:1.6px;border-radius:inherit;z-index:-1;pointer-events:none;
+ background:radial-gradient(circle at var(--x) 50%,rgba(165,243,252,.26),transparent 38%),radial-gradient(circle at calc(100% - var(--x)) 50%,rgba(253,230,138,.24),transparent 40%),radial-gradient(circle at 50% 120%,rgba(221,214,254,.20),transparent 60%);
+ animation:nvglow 7s ease-in-out infinite alternate}
+@keyframes nvspin{to{--a:360deg}}
+@keyframes nvglow{from{--x:5%}to{--x:95%}}
+@media(max-width:640px){.nvc{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;border-radius:20px}}
+@media(prefers-reduced-motion:reduce){.nvc::before,.nvc::after{animation:none}}
+/* ===== site guide box ===== */
+section.gd{padding:16px 16px 0}
+.gd details{background:linear-gradient(145deg,#14110a,#0b0b0b);border:1px solid #f59e0b33;border-radius:18px;overflow:hidden}
+.gd summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;font-size:16px}
+.gd summary::-webkit-details-marker{display:none}
+.gd summary span{color:var(--mu);font-size:12px;margin-left:auto}
+.gd summary::after{content:"▾";color:var(--am);transition:.2s}.gd details[open] summary::after{transform:rotate(180deg)}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;padding:0 12px 14px}
+.gg a{display:flex;align-items:center;gap:10px;background:#0a0a0a;border:1px solid var(--bd);border-radius:12px;padding:10px 12px;transition:.15s}
+.gg a:hover{border-color:var(--am);transform:translateY(-1px)}
+.gg i{font-style:normal;font-size:20px;flex:none}.gg b{display:block;font-size:14px}.gg small{color:var(--mu);font-size:12px}
+@media(max-width:640px){.gg{grid-template-columns:1fr 1fr}.gg small{display:none}.gd summary span{display:none}}
+/* ===== chart search ===== */
+.sr{position:relative;margin:0 0 12px}
+.sr::before{content:"🔎";position:absolute;left:13px;top:12px;font-size:15px;pointer-events:none}
+.sr input{width:100%;background:#0a0a0a;border:1px solid var(--bd);color:var(--tx);border-radius:12px;padding:13px 14px 13px 40px;font-size:15px}
+.sr input:focus{outline:0;border-color:var(--am)}
+.cr{position:absolute;left:0;right:0;top:100%;z-index:35;background:#0d0d0d;border:1px solid #2a2a2a;border-radius:12px;margin-top:6px;max-height:340px;overflow:auto;display:none;box-shadow:0 14px 40px #000c}
+.ci{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--bd);cursor:pointer;font-size:14px}
+.ci:first-child{border-top:0}.ci:hover{background:#171717}
+.ci img{width:26px;height:26px;border-radius:50%;flex:none}
+.ci .av{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--am),var(--am2));color:#000;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex:none}
+.ci small{display:block;color:var(--mu);font-size:12px}
+.ci em{margin-left:auto;font-style:normal;color:var(--am);font-size:12px;white-space:nowrap;text-align:right}
+</style>
+<style>#t2,#t2b{display:none!important}</style>
+</head>
+<body>
+<div class="ofr" id="ofr"><div><span>🔥 🎄 CHRISTMAS OFFER: 1 Month VIP for just $5 <s style="opacity:.7">$49</s></span><span>🔄 New coin list every 3 days</span><span>⏳ Christmas offer ends Jan 1 · <b class="oc mono">--</b> left</span><span>🔥 🎄 CHRISTMAS OFFER: 1 Month VIP for just $5 <s style="opacity:.7">$49</s></span><span>🔄 New coin list every 3 days</span><span>⏳ Christmas offer ends Jan 1 · <b class="oc mono">--</b> left</span><span>🔥 🎄 CHRISTMAS OFFER: 1 Month VIP for just $5 <s style="opacity:.7">$49</s></span><span>🔄 New coin list every 3 days</span><span>⏳ Christmas offer ends Jan 1 · <b class="oc mono">--</b> left</span><span>🔥 🎄 CHRISTMAS OFFER: 1 Month VIP for just $5 <s style="opacity:.7">$49</s></span><span>🔄 New coin list every 3 days</span><span>⏳ Christmas offer ends Jan 1 · <b class="oc mono">--</b> left</span></div></div>
+<div class="tick mono"><div id="tk"></div></div>
+<nav><div class="nv">
+ <a class="lg" href="#top"><i>◆</i><span>Nova<b>Coin</b></span></a>
+ <div class="lk" id="lk" onclick="this.classList.remove('on')">
+  <a href="#top">Home</a><a href="#trade">Trade</a><a href="#markets">Markets</a><a href="#markets" onclick="lm('meme-token')">Meme Coins</a><a href="#launches">New Launches</a><a href="#news">Red Folder</a><a href="#checker">Safety Check</a><a href="#tax">Crypto Tax</a><a href="#sponsors">Sponsored</a><a href="#partners" id="nvp" style="display:none">Exchanges</a><a href="#learn" id="nvl" style="display:none">Guide</a><a href="#picks">VIP Picks</a><a href="#about">About</a><a href="#why">Why Join</a><a href="#project">New Project</a><a href="#signup">Sign up</a><a href="#contact">Contact</a><a href="#" onclick="om('mv');return false" style="color:var(--am);font-weight:700">Get VIP – <span class="pp">$5</span></a>
+ </div>
+ <div class="nvc">
+ <a class="btn bp su-n" href="#signup">Sign up</a>
+ <button class="btn bd ic i-heart" onclick="om('md2')">Donate</button>
+ <button class="btn bg ic i-wallet" id="wb" onclick="tp()">Wallet</button>
+ <button class="btn bp ic i-crown" onclick="om('mv')">VIP <span class="pp">$5</span></button>
+</div><button class="bm" onclick="lk.classList.toggle('on')">☰</button>
+</div></nav>
+<div class="pn" id="pn">
+ <div id="ws">
+  <div class="pt">Connect wallet</div>
+  <button class="wo" onclick="wc('mm')"><svg viewBox="0 0 32 32" width="24" height="24"><polygon points="3,3 13,10 10,15 5,10" fill="#e17726"/><polygon points="29,3 19,10 22,15 27,10" fill="#e27625"/><polygon points="6,13 10,8 16,11 22,8 26,13 22,22 16,29 10,22" fill="#f6851b"/><polygon points="12,17 16,22 20,17 16,15" fill="#763e1a"/><circle cx="12.5" cy="14" r="1.3" fill="#161616"/><circle cx="19.5" cy="14" r="1.3" fill="#161616"/></svg><span>MetaMask</span></button>
+  <button class="wo" onclick="wc('tw')"><svg viewBox="0 0 32 32" width="24" height="24"><path d="M16 2.5l11 4v8.5c0 7.2-4.6 12.2-11 14.5C9.6 27.2 5 22.2 5 15V6.5z" fill="#0500ff"/><path d="M16 7.5l6.5 2.4v5.3c0 4.4-2.7 7.6-6.5 9.2-3.8-1.6-6.5-4.8-6.5-9.2V9.9z" fill="#fff"/><path d="M16 11l3.5 1.3v3c0 2.3-1.4 4-3.5 5-2.1-1-3.5-2.7-3.5-5v-3z" fill="#0500ff"/></svg><span>Trust Wallet</span></button>
+  <button class="wo" onclick="wc('cb')"><svg viewBox="0 0 32 32" width="24" height="24"><circle cx="16" cy="16" r="14" fill="#0052ff"/><circle cx="16" cy="16" r="7" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="33 11" transform="rotate(30 16 16)"/></svg><span>Coinbase Wallet</span></button>
+  <button class="wo" onclick="wc('ph')"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="8" fill="#ab9ff2"/><path d="M7 24v-9.5C7 9.8 10.8 6.5 16 6.5S25 9.8 25 14.5V24l-3-2.4-2.8 2.4-3.2-2.4-3.2 2.4-2.8-2.4z" fill="#fff"/><circle cx="12.8" cy="14.5" r="1.7" fill="#3c315b"/><circle cx="19.2" cy="14.5" r="1.7" fill="#3c315b"/></svg><span>Phantom</span></button>
+  <button class="wo" onclick="wc('in')"><svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="#f59e0b" stroke-width="1.8"><circle cx="16" cy="16" r="12"/><ellipse cx="16" cy="16" rx="5" ry="12"/><path d="M4 16h24M6 9.5h20M6 22.5h20"/></svg><span>Other browser wallet</span></button>
+  <div class="ms" id="wm"></div>
+ </div>
+ <div id="wd" style="display:none"><div class="pt">Wallet connected</div><div class="ad mono" id="wad"></div><button class="btn bg" style="width:100%" onclick="wx()">Disconnect</button></div>
+ <div class="dv"><span>or sign up</span></div>
+ <div class="tb2"><button id="t1" class="on" onclick="stab(1)">Email</button><button id="t2" onclick="stab(2)">Phone</button></div>
+ <input id="se" type="email" placeholder="Email address">
+ <div id="sp"><select id="cc2"></select><input id="sn" type="tel" placeholder="Phone number"></div>
+ <input id="so" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="6-digit code" style="display:none">
+ <button class="btn bp" id="sbt" style="width:100%" onclick="su()">Send verification code</button>
+ <div class="ms" id="sm2"></div>
+</div>
+<div class="nb" id="nb" onclick="tch()"><span>👋 Need help? Ask me about <b>VIP</b>, price or payment!</span><i onclick="event.stopPropagation();nbx()" aria-label="Close">✕</i></div>
+<button class="chb" id="chb" onclick="tch()" aria-label="Chat with Nova"><svg viewBox="0 0 48 48" width="36" height="36" aria-hidden="true"><line x1="24" y1="6" x2="24" y2="11" stroke="#0b0b0b" stroke-width="2.5" stroke-linecap="round"/><circle class="an" cx="24" cy="5" r="3" fill="#fff"/><rect x="2" y="22" width="4" height="9" rx="2" fill="#0b0b0b"/><rect x="42" y="22" width="4" height="9" rx="2" fill="#0b0b0b"/><rect x="7" y="11" width="34" height="28" rx="11" fill="#0b0b0b"/><ellipse class="ey" cx="17" cy="24" rx="3.4" ry="4.4" fill="#fbbf24"/><ellipse class="ey" cx="31" cy="24" rx="3.4" ry="4.4" fill="#fbbf24"/><path d="M18 32q6 5 12 0" stroke="#fbbf24" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><u class="bdg" id="bdg">1</u></button>
+<div class="chat" id="chx" role="dialog" aria-label="Nova assistant"><div class="chh"><div class="av"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><line x1="24" y1="6" x2="24" y2="11" stroke="#0b0b0b" stroke-width="2.5" stroke-linecap="round"/><circle class="an" cx="24" cy="5" r="3" fill="#fff"/><rect x="2" y="22" width="4" height="9" rx="2" fill="#0b0b0b"/><rect x="42" y="22" width="4" height="9" rx="2" fill="#0b0b0b"/><rect x="7" y="11" width="34" height="28" rx="11" fill="#0b0b0b"/><ellipse class="ey" cx="17" cy="24" rx="3.4" ry="4.4" fill="#fbbf24"/><ellipse class="ey" cx="31" cy="24" rx="3.4" ry="4.4" fill="#fbbf24"/><path d="M18 32q6 5 12 0" stroke="#fbbf24" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div><div class="ht"><b>Nova</b><small><i class="od"></i>Automated assistant · online</small></div><span onclick="tch()" aria-label="Close">✕</span></div><div class="chm" id="chm"></div><div class="chq" id="chq"></div><div class="chi"><input id="chi2" maxlength="200" placeholder="Ask about VIP, price, payment..." onkeydown="if(event.key=='Enter')chs()"><button onclick="chs()" aria-label="Send">➤</button></div><div class="cft">Automated answers · not financial advice</div></div>
+<div class="toast" id="ts" onclick="this.classList.remove('on');location.hash='#picks'"></div>
+
+<section class="gd" id="guide"><details id="gdd" open><summary><b>📍 What's on NovaCoin</b><span>Tap any item to jump to it</span></summary>
+ <div class="gg">
+  <a href="#trade"><i>📈</i><div><b>Live Charts &amp; Search</b><small>Candles, volume, buy/sell. Search any coin</small></div></a>
+  <a href="#markets"><i>💹</i><div><b>Markets</b><small>Main coins, live prices</small></div></a>
+  <a href="#markets" onclick="lm('meme-token')"><i>🐸</i><div><b>Meme Coins</b><small>Top memes and fresh DEX picks</small></div></a>
+  <a href="#launches"><i>🚀</i><div><b>New Launches</b><small>Live new coins from DEX markets</small></div></a>
+  <a href="#picks"><i>👑</i><div><b>VIP Coin List</b><small>New screened list every 3 days</small></div></a>
+  <a href="#news"><i>🔴</i><div><b>Red Folder News</b><small>Events that move crypto</small></div></a>
+  <a href="#checker"><i>🛡️</i><div><b>Token Safety Checker</b><small>Scan a contract for red flags</small></div></a>
+  <a href="#tax"><i>🧮</i><div><b>India Crypto Tax</b><small>VDA tax calculator</small></div></a>
+  <a href="#sponsors"><i>📢</i><div><b>Sponsored Projects</b><small>Paid placements (ads)</small></div></a>
+  <a href="#about"><i>ℹ️</i><div><b>About</b><small>How we analyze projects</small></div></a>
+  <a href="#why"><i>🤝</i><div><b>Why Join Us</b><small>Research, live charts, community</small></div></a>
+  <a href="#project"><i>🆕</i><div><b>Our New Project</b><small>What is coming next</small></div></a>
+  <a href="#signup"><i>✉️</i><div><b>Sign Up</b><small>Email or phone, any country</small></div></a>
+  <a href="#contact"><i>📞</i><div><b>Contact</b><small>Send us a message</small></div></a>
+  <a href="#" onclick="tch();return false"><i>💬</i><div><b>Nova Assistant</b><small>Ask about VIP, price, payment</small></div></a>
+ </div></details></section>
+
+<section class="hero" id="top">
+ <div>
+  <div class="pill">New coin list every 3 days</div>
+  <h1>Research-backed <em>coin picks</em> for our community</h1>
+  <p class="sub">Join our VIP community and get a fresh, screened list of 3 established meme coins every 3 days. Live charts, live markets, all in one place.</p>
+  <div class="st"><div><b class="mono">3 Days</b><span>List refresh cycle</span></div><div><b class="mono"><s class="wp" style="color:var(--mu);font-size:16px">$49</s> <span class="pp">$5</span></b><span>1 month VIP · Christmas offer 🎄</span></div><div><b class="mono">24/7</b><span>Live markets</span></div></div>
+  <div class="ctas"><button class="btn bp" onclick="om('mv')">Become VIP – <span class="pp">$5</span> →</button><a class="btn bw" href="#signup">Sign up</a><a class="btn bg" href="#trade">View Live Chart</a></div>
+  
+ </div>
+ <div class="pc">
+  <div class="t"><div><b>Market Pulse</b><div style="color:var(--mu);font-size:13px">Top coin live</div></div><span class="tag" id="h24">--</span></div>
+  <div class="bal mono" id="hp">$--</div>
+  <svg id="hs" viewBox="0 0 400 120" preserveAspectRatio="none" style="width:100%;height:120px;background:#080808;border-radius:12px"></svg>
+  <div class="mini"><div><b id="m1">--</b><span>BTC</span></div><div><b id="m2">--</b><span>ETH</span></div><div><b id="m3">--</b><span>SOL</span></div></div>
+ </div>
+</section>
+
+<section id="trade">
+ <h2>Chart Data Analysis</h2><p class="sec-s">Live market data flowing into price, volume and momentum analysis.</p>
+ <div class="ch">
+  <div class="sr"><input id="cq" type="search" placeholder="Search any coin, token or contract address (e.g. PEPE, SOL, 0x...)" autocomplete="off" oninput="csq()" onfocus="csq()" onkeydown="if(event.key=='Enter'){var f=$('cr').querySelector('.ci');if(f)f.click()}"><div class="cr" id="cr"></div></div>
+  <div class="bar">
+   <select id="sy" onchange="tvLoad($('sy').value)" style="display:none"></select><div class="grp" id="pr2"></div>
+  </div>
+  <div id="tvc"></div>
+ </div>
+</section>
+
+<section id="markets">
+ <h2>Markets</h2><p class="sec-s">The 6 main coins. Tap a coin to open its chart.</p>
+ <div class="grp" style="margin-bottom:14px"><button id="mk1" class="on" onclick="lm('')">Main Coins</button><button id="mk2" onclick="lm('meme-token')">Meme Coins</button></div>
+ <div class="tw"><table><thead><tr><th>Coin</th><th>Price</th><th>24h</th><th>Market Cap</th><th>Volume</th></tr></thead><tbody id="tb"></tbody></table></div>
+ <div class="pf" id="mst" style="margin-top:8px"></div>
+ <div id="mdex" style="display:none;margin-top:18px">
+  <div class="pt" style="margin-bottom:8px">🔥 Fresh from DEX <span class="liv">LIVE</span> <span style="color:var(--mu);font-weight:400;font-size:12px">— new meme coin launches with real liquidity, from GeckoTerminal/DEX Screener · prices every minute, list re-ranked every 5 minutes</span></div>
+  <div class="tw"><table><thead><tr><th>Coin</th><th>Chain</th><th>Price</th><th>24h</th><th>Liquidity</th><th>Volume</th><th>Age</th></tr></thead><tbody id="mdx"></tbody></table></div>
+ </div>
+</section>
+
+<div class="adslot" data-i="0"></div>
+<section id="launches">
+ <h2>New Launches <span class="liv">LIVE</span></h2><p class="sec-s">Freshly launched coins from DEX markets. The list updates automatically.</p>
+ <div class="grp" id="lf" style="margin-bottom:14px"></div>
+ <div class="tw"><table><thead><tr><th>Coin</th><th>Chain</th><th>Price</th><th>24h</th><th>Liquidity</th><th>Volume</th><th>Age</th></tr></thead><tbody id="lb"></tbody></table></div>
+ <div style="color:var(--mu);font-size:12px;margin-top:8px" id="ls"></div>
+</section>
+
+<section id="picks">
+ <div class="vip" id="vp">
+  <div class="vh">
+   <div><h2>VIP Coin List</h2><p style="color:var(--mu)">Fresh list every 3 days. Next update in:</p></div>
+   <div class="cd mono" id="cdn"></div>
+  </div>
+  <div class="pt" style="margin-bottom:8px">Free preview: top 2 moving coins by volume <span style="color:var(--mu);font-weight:400;font-size:12px">(live market data, not advice) · re-ranked every 5 minutes</span></div>
+  <div class="pv" id="pv"><div>Loading...</div></div>
+  <div class="al" id="al"></div><div id="tgb" style="margin:10px 0"></div>
+  <div class="pk"><div class="pk-in tw" style="border:0;padding:0"><table><thead><tr><th>Coin</th><th>Entry Zone</th><th>Target</th><th>Stop</th><th>Note</th></tr></thead><tbody id="pk"></tbody></table></div>
+  <div class="ov"><div style="font-size:30px">🔒</div><b>VIP members only</b><div class="price"><s class="wp" style="color:var(--mu);font-size:22px">$49</s> <span class="pp">$5</span></div><button class="btn bp" onclick="om('mv')">Unlock VIP List</button></div></div>
+  <p style="color:var(--mu);font-size:12px;margin-top:14px">Crypto is high risk. These are automatic screening results, not financial advice and not guaranteed. Never invest more than you can afford to lose.</p>
+ </div>
+</section>
+
+<section>
+ <div class="ab" id="about">
+  <h2>We analyze crypto projects, so you don't have to</h2>
+  <p>NovaCoin is a crypto community. Every 3 days VIP members see 3 established meme coins, picked automatically by market cap and trading volume. This is not a team or tokenomics review and nothing is guaranteed. Always do your own research.</p>
+  <div class="chp"><span>Tokenomics</span><span>Liquidity &amp; volume</span><span>Community strength</span><span>Chart structure</span><span>Risk checks</span></div>
+ </div>
+</section>
+<section id="why">
+ <h2>Why join us</h2><p class="sec-s">Built by a community, for the community.</p>
+ <div class="g3">
+  <div class="fc"><div class="ic">🔍</div><b>Screened picks</b><p>3 established meme coins every 3 days, screened by market cap and volume. Do your own research.</p></div>
+  <div class="fc"><div class="ic">📈</div><b>Live charts</b><p>Track any coin from 5 minute to 4 hour candles right on the site.</p></div>
+  <div class="fc"><div class="ic">🤝</div><b>Community</b><p>Join a group of traders who share ideas and help each other grow.</p></div>
+ </div>
+</section>
+
+<section id="news"><div class="sc">
+ <h2>Red Folder News <span class="liv">LIVE</span></h2><p class="sec-s">High-impact economic events (rates, inflation, jobs) that can move crypto within minutes. Live countdowns for VIP members, plus special events we add ourselves.</p>
+ <div class="vip" style="padding:14px" id="nw"></div>
+ <p style="color:var(--mu);font-size:12px;margin-top:10px">Times shown in your local time. Information only, not financial advice. Markets can move either way.</p>
+</div></section>
+<section id="tax"><div class="sc">
+ <h2>India Crypto Tax Calculator</h2><p class="sec-s">Estimate tax on crypto sales under India's VDA rules: flat 30% on each gain, 4% cess, 1% TDS credit. Add one row per sale.</p>
+ <div class="vip tx" style="padding:18px">
+  <div style="display:grid;grid-template-columns:1fr 1fr auto;gap:8px;color:var(--mu);font-size:12px;margin-bottom:6px"><span>Sale value (₹)</span><span>Buy cost (₹)</span><span></span></div>
+  <div id="txs"></div>
+  <button class="btn bg" onclick="txAdd()">+ Add another sale</button>
+  <div style="margin-top:12px"><label style="color:var(--mu);font-size:12px">TDS already deducted by the exchange (₹). Leave empty to assume 1% of total sale value.</label><input id="txd" inputmode="decimal" placeholder="Optional" oninput="txCalc()"></div>
+  <div class="rs" id="txo" style="margin-top:14px"></div>
+  <p style="color:var(--mu);font-size:12px;margin-top:12px">Rules used: 30% on gain with only the buy cost deductible, no loss set-off or carry-forward (a loss counts as zero), 4% health &amp; education cess, 1% TDS as a credit. Surcharge is not included and the TDS threshold and 20% no-PAN rate are not modelled. This is an estimate, not tax advice. Check with a chartered accountant.</p>
+  <div class="spg" id="txl"></div>
+ </div></div></section>
+<div class="adslot" data-i="1"></div>
+<section id="checker"><div class="sc">
+ <h2>Token Safety Checker</h2><p class="sec-s">Paste a token contract address to scan for common red flags: honeypot, high tax, mint rights, holder concentration. 3 free checks a day, unlimited for VIP.</p>
+ <div class="vip" style="padding:18px">
+  <div class="chk"><select id="tcn"><option value="56">BNB Chain</option><option value="1">Ethereum</option><option value="solana">Solana</option><option value="8453">Base</option><option value="137">Polygon</option><option value="42161">Arbitrum</option><option value="10">Optimism</option><option value="43114">Avalanche</option></select><input id="tca" placeholder="Token contract address (EVM 0x... or Solana)"><button class="btn bp" id="tcb" onclick="tkCheck()">Check</button></div>
+  <div class="ms" id="tcm"></div><div class="rs" id="tcr"></div>
+  <p style="color:var(--mu);font-size:12px;margin-top:12px">Automated scan using public data (GoPlus, DEX Screener). A clean result does not mean a coin is safe, and no profit is guaranteed. Not financial advice.</p>
+ </div></div></section>
+<section id="sponsors"><div class="sc">
+ <h2>Sponsored Projects</h2><p class="sec-s">Paid placements by project teams. <b>These are advertisements, not our research, and not part of the VIP list.</b> Do your own research.</p>
+ <div class="spg" id="spg"></div>
+</div></section>
+<section id="partners" style="display:none"><div class="sc">
+ <h2>Trade on trusted exchanges</h2><p class="sec-s"><b>Referral links:</b> if you sign up through them we may earn a commission, at no extra cost to you. This is not research or advice.</p>
+ <div class="spg" id="rfg"></div>
+</div></section>
+<section id="learn" style="display:none"><div class="sc">
+ <div class="vip" style="padding:20px"><span class="pill">Guide</span><h2 id="gt" style="margin-top:12px"></h2><p class="sec-s" id="gx"></p><a class="btn bp" id="gb" target="_blank" rel="noopener" style="display:inline-block"></a></div>
+</div></section>
+<section id="project">
+ <div class="pj">
+  <div class="vis">🚀</div>
+  <div><span class="pill">Coming soon</span><h2 style="margin-top:14px">Our New Project</h2><p class="sec-s" style="margin-bottom:18px">Something new is coming to the NovaCoin community. Tap below to see the details.</p><button class="btn bp" onclick="om('mp')">Open Project</button></div>
+ </div>
+</section>
+
+<section id="signup">
+ <div class="vip sf" style="max-width:640px;margin:auto">
+  <h2>Join the community</h2><p class="sec-s">Sign up with your email or a phone number from any country.</p>
+  <div class="tb2"><button id="t1b" class="on" onclick="stab(1,'b')">Email</button><button id="t2b" onclick="stab(2,'b')">Phone</button></div>
+  <input id="seb" type="email" placeholder="Email address">
+  <div id="spb"><select id="cc2b"></select><input id="snb" type="tel" placeholder="Phone number"></div>
+  <input id="sob" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="6-digit code" style="display:none">
+  <button class="btn bp" id="sbtb" style="width:100%" onclick="su('b')">Send verification code</button>
+  <div class="ms" id="sm2b"></div>
+  <p style="color:var(--mu);font-size:12px;margin-top:12px">Crypto is high risk. By signing up you accept our <a href="#" onclick="om('mt');return false" style="text-decoration:underline">Terms and Risk Disclosure</a>.</p>
+ </div>
+</section>
+<section id="contact">
+ <h2>Contact us</h2><p class="sec-s">Questions about VIP or the community? Send us a message.</p>
+ <div class="cts">
+  <div><input id="cn" placeholder="Your name"><input id="ce" type="email" placeholder="Email"><textarea id="cm" placeholder="Message"></textarea><button class="btn bp" onclick="sendC()">Send Message</button><div class="ms" id="cs2"></div></div>
+  <div class="fc"><b>Join our community</b><p style="margin:8px 0">Telegram: <span style="color:var(--am)">@NovaCoinOfficial</span></p><p>Email: <span style="color:var(--am)">novacoinin2026@gmail.com</span></p><p style="margin-top:8px">EDC Complex, Plot No 36,<br>Patto Centre, Panaji,<br>Goa - 403001, India</p></div>
+ </div>
+</section>
+
+<footer><div class="fg">
+ <div><b>NovaCoin</b><p>Crypto project analysis and coin lists for our community.</p></div>
+ <div><b>Explore</b><a href="#trade">Live chart</a><a href="#markets">Markets</a><a href="#picks">VIP picks</a><a href="#news">Red Folder news</a><a href="#checker">Token safety check</a><a href="#tax">India crypto tax calculator</a><a href="#sponsors">Sponsored</a><a href="#project">New project</a></div>
+ <div><b>Support</b><a href="#contact">Contact us</a><a href="#signup">Sign up</a><a href="#" onclick="tch();return false">Live chat</a></div>
+ <div><b>Legal</b><a href="#" onclick="om('mt');return false">Terms of Service</a><a href="#" onclick="om('mpv');return false">Privacy Policy</a><a href="#" onclick="om('mt');return false">Risk Disclosure</a></div>
+ <div><b>Community</b><a id="sl-tg" href="#">Telegram</a><a id="sl-x" href="#">X (Twitter)</a><a id="sl-yt" href="#">YouTube</a></div>
+</div>
+<p>Risk notice: Crypto prices can fall quickly and you can lose money. Our coin lists are automatic screening results, not financial advice, and no profit is guaranteed. Do your own research.</p>
+<p>What we do promise: a new list every 3 days, clear disclosure whenever we hold an interest in a project, and a reply to every support email within 2 business days. If your VIP does not unlock after a confirmed payment, email <a href="mailto:novacoinin2026@gmail.com" style="color:var(--am)">novacoinin2026@gmail.com</a> and we will fix it or refund your payment.</p>
+<p>NovaCoin · EDC Complex, Plot No 36, Patto Centre, Panaji, Goa - 403001, India · novacoinin2026@gmail.com</p>
+<p>© 2026 NovaCoin</p></footer>
+
+<div class="md" id="mv"><div class="mb">
+ <h3>Become VIP – <span class="pp">$5</span></h3>
+ <p style="color:var(--mu);font-size:14px">Pay by UPI, or contact us. VIP unlocks after we check your payment.</p>
+ <p id="ofn" style="color:var(--am);font-size:13px;margin-top:8px">Limited offer until Jan 1: 1 month of VIP for $5 instead of $49. Every 3 days a new coin list is shown to VIP members only. <a href="#" onclick="cm('mv');om('mt');return false" style="text-decoration:underline">Terms</a></p>
+ <div class="grp" id="plg" style="margin:12px 0 4px"></div><div class="pf">Every plan includes: VIP coin list every 3 days · coin names in alerts · unlimited Token Safety Checks · live Red Folder news</div><input id="ve" type="email" placeholder="Your email (used to restore VIP on any device)" style="margin-top:12px">
+ <div id="upib" style="display:none;margin-top:16px;border-top:1px solid var(--bd);padding-top:14px">
+  <b>Pay by UPI (Google Pay, PhonePe, Paytm)</b>
+  <div id="upa" style="text-align:center"></div>
+  <a id="upl" class="btn bw" style="display:block;text-align:center;margin:8px 0">Open UPI app</a>
+  <input id="utr" inputmode="numeric" maxlength="12" placeholder="12-digit UPI reference (UTR) after paying">
+  <button class="btn bw" onclick="usend()" style="margin-top:8px">Submit / check my UPI payment</button>
+  <div style="font-size:12px;color:var(--mu);margin-top:6px">UPI payments are checked by hand. Enter your email above. After approval, press the button again to unlock VIP.</div>
+  <div id="um" style="font-size:13px;margin-top:6px"></div>
+ </div>
+ <div style="margin-top:14px;border-top:1px solid var(--bd);padding-top:14px">
+  <b>Contact me for VIP (card / wallet users)</b>
+  <p style="font-size:13px;color:var(--mu);margin:6px 0">Send a message and we will reply with payment details. Email: <span style="color:var(--am)">novacoinin2026@gmail.com</span></p>
+  <textarea id="vmsg" rows="3" placeholder="Your message (plan, card or wallet, payment reference)" style="width:100%;background:#111;color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:10px;font:inherit"></textarea>
+  <button class="btn bp" style="width:100%;margin-top:8px" onclick="vsend()">Send message</button>
+  <p style="font-size:13px;color:var(--mu);margin:12px 0 6px">Already approved? Enter your email above and your UTR.</p>
+  <input id="vref" placeholder="12-digit UTR">
+  <button class="btn bw" style="width:100%;margin-top:8px" onclick="vunlock()">Unlock VIP</button>
+  <div id="vst" style="font-size:13px;margin-top:6px"></div>
+ </div>
+ 
+ <button class="btn bg" style="width:100%;margin-top:8px" onclick="cm('mv')">Close</button>
+ <div class="ms" id="vm"></div>
+</div></div>
+<div class="md" id="md2"><div class="mb" style="text-align:center">
+ <h3>Support NovaCoin</h3>
+ <p style="color:var(--mu);font-size:14px;margin:6px 0 14px">Donations are voluntary and do not unlock VIP.</p>
+ <div class="ad mono">kalilinux4835-1@okaxis</div>
+ <div class="db"><a class="btn bp ic i-pay" href="upi://pay?pa=kalilinux4835-1@okaxis&pn=NovaCoin&cu=INR">Pay by UPI</a>
+ <button class="btn bg ic i-copy" onclick="dcp()">Copy UPI ID</button>
+ <a class="btn bg ic i-mail" href="mailto:novacoinin2026@gmail.com?subject=Message%20for%20NovaCoin">Send message</a>
+ <a class="btn bg ic i-chat" href="#contact" onclick="cm('md2')">Contact us</a></div>
+ <div class="ms" id="dm"></div>
+ <button class="btn bg" style="width:100%" onclick="cm('md2')">Close</button>
+</div></div>
+<div class="md" id="mp"><div class="mb">
+ <h3>🚀 New Project</h3>
+ <p style="color:var(--mu);font-size:14px;margin:8px 0 14px">Details coming soon. We have a financial interest in our own project, so this is promotion, not independent research.</p>
+ <button class="btn bp" style="width:100%" onclick="cm('mp')">Close</button>
+</div></div>
+
+<div class="md" id="mpv"><div class="mb">
+ <h3>Privacy Policy</h3>
+ <p style="color:var(--mu);font-size:13px;margin:6px 0 12px">Last updated: December 2026</p>
+ <div style="font-size:14px;line-height:1.6;color:#d4d4d8">
+  <p><b>What we collect.</b> The email or phone number you enter when you sign up (we send you a one-time verification code by email or SMS), the name, email and message you send through the contact form, and for VIP: your email, the UPI reference (UTR) of your payment and the date VIP expires. Blockchain transactions are public by nature.</p>
+  <p style="margin-top:10px"><b>On your device.</b> We store a VIP access token and a few small preferences in your browser's local storage. We do not set advertising cookies ourselves. If third-party ads are shown to non-VIP visitors, the ad network may use its own cookies and identifiers under its own policy. We also count visits anonymously (page, country and referring site); your IP address is only used to make a one-way daily hash and is never stored.</p>
+  <p style="margin-top:10px"><b>How we use it.</b> To run your account and VIP access, verify payments, reply to your messages and send the updates you signed up for. We do not sell your data.</p>
+  <p style="margin-top:10px"><b>Third parties.</b> This site loads charts and data from Binance, CoinGecko, GeckoTerminal and DEX Screener, and runs on Cloudflare. Verification codes are delivered through an email provider (Resend) and an SMS provider (Twilio). These services may receive your IP address under their own policies. Your wallet only shares your address with us if you connect it.</p>
+  <p style="margin-top:10px"><b>Your choices.</b> To see or delete your data, email <span style="color:var(--am)">novacoinin2026@gmail.com</span>. We reply within 2 business days. Payment records may be kept as long as needed to resolve disputes.</p>
+ </div>
+ <button class="btn bp" style="width:100%;margin-top:16px" onclick="cm('mpv')">Close</button>
+</div></div>
+<div class="md" id="mt"><div class="mb">
+ <h3>Terms of Service</h3>
+ <p style="color:var(--mu);font-size:13px;margin:6px 0 12px">Please read these terms before joining NovaCoin. Our <a href="#" onclick="cm('mt');om('mpv');return false" style="text-decoration:underline">Privacy Policy</a> explains how we handle your data.</p>
+ <div style="font-size:14px;line-height:1.6;color:#d4d4d8">
+  <p><b>1. VIP coin updates.</b> A new coin update (VIP Coin List) is published every 3 days. Only VIP members can view it. New coin alerts are also for VIP members. VIP lasts for the plan you paid for (1, 3 or 12 months) from the day your payment is confirmed. VIP also includes unlimited Token Safety Checks and live Red Folder news.</p>
+  <p style="margin-top:10px" id="trm2"></p>
+  <p style="margin-top:10px"><b>3. Payment.</b> VIP is paid by UPI, or as arranged with us by email. Payments are checked by hand. If your VIP does not unlock after a successful payment, email <span style="color:var(--am)">novacoinin2026@gmail.com</span> and we will fix it or refund your payment.</p>
+  <p style="margin-top:10px"><b>4. Not financial advice.</b> Our lists and alerts are automatic screening results only. They are not financial advice and no profit is guaranteed. Crypto, especially meme coins, is very risky and prices can fall quickly. Never invest more than you can afford to lose and always do your own research.</p>
+  <p style="margin-top:10px"><b>5. Disclosure.</b> We may hold an interest in some projects, including our own project. Promotion of our own project is marked as such. Referral links to exchanges may earn us a commission. The tax calculator is an estimate and not tax advice. Sponsored listings are paid advertisements, are marked "Sponsored", and are not our research. The India tax calculator gives estimates only and is not tax advice. Third-party ads may be shown to non-VIP visitors. Red Folder news and the Token Safety Checker are automated information tools; they can be late or wrong and are not financial advice.</p>
+  <p style="margin-top:10px"><b>6. Your responsibility.</b> You are responsible for your own trades and for following the laws of your country. VIP access is for you only. Do not share or resell the lists.</p>
+  <p style="margin-top:10px"><b>7. Changes.</b> We may update these terms, the offer or the service. Updated terms apply from the day they are posted on this page.</p>
+  <p style="margin-top:10px"><b>8. Contact.</b> <span style="color:var(--am)">novacoinin2026@gmail.com</span></p>
+ </div>
+ <button class="btn bp" style="width:100%;margin-top:16px" onclick="cm('mt')">Close</button>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* ===== EDIT THESE ===== */
+var PAY_ADDRESS=""; /* your 0x address on BNB Smart Chain */
+var API="https://novacoin-api.novacoinin2026.workers.dev"; /* Paste your Cloudflare Worker URL here, e.g. "https://coinnova-api.yourname.workers.dev" (no / at the end). While empty, payments and sign-up stay off. */
+var SOCIAL={telegram:"",x:"",youtube:""}; /* full links; empty = link hidden */
+var PICKS=[]; /* VIP picks now come from the server only after payment is verified. Publish them with the admin call in SETUP.md */
+var CYCLE_START=Date.UTC(2026,11,7); /* first list day */
+var OFFER_END=Date.UTC(2026,11,31,18,30); /* Jan 1 2027, 00:00 India time (IST) */
+var OFFER_PRICE=5,FULL_PRICE=49; /* USDT: offer until Jan 1, then regular */
+function PR(){return Date.now()<OFFER_END?OFFER_PRICE:FULL_PRICE}
+var PLANS=[{id:"m1",label:"1 month",days:30,offer:5,regular:49},{id:"m3",label:"3 months",days:90,offer:12,regular:119},{id:"m12",label:"12 months",days:365,offer:39,regular:399}]; /* keep identical to PLANS in worker.js */
+var PLAN="m1";
+function PCUR(){for(var i=0;i<PLANS.length;i++)if(PLANS[i].id==PLAN)return PLANS[i];return PLANS[0]}
+function PP(){var p=PCUR();return Date.now()<OFFER_END?p.offer:p.regular}
+/* ===================== */
+var $=function(i){return document.getElementById(i)};
+var SYM=[["BTC","BTCUSDT"],["ETH","ETHUSDT"],["SOL","SOLUSDT"],["BNB","BNBUSDT"],["XRP","XRPUSDT"],["DOGE","DOGEUSDT"],["ADA","ADAUSDT"],["AVAX","AVAXUSDT"],["LINK","LINKUSDT"],["UNI","UNIUSDT"],["AAVE","AAVEUSDT"],["POL","POLUSDT"],["DOT","DOTUSDT"],["LTC","LTCUSDT"],["TRX","TRXUSDT"],["TON","TONUSDT"],["NEAR","NEARUSDT"],["SUI","SUIUSDT"],["APT","APTUSDT"],["ARB","ARBUSDT"],["OP","OPUSDT"],["INJ","INJUSDT"],["SHIB","SHIBUSDT"],["PEPE","PEPEUSDT"],["WIF","WIFUSDT"],["BONK","BONKUSDT"],["FLOKI","FLOKIUSDT"]];
+var cur="BTCUSDT",VIP=false;
+function sm(v){v=+v;if(!v)return"0";return v>=0.001?v.toPrecision(3):v.toFixed(Math.min(12,Math.max(2,2-Math.floor(Math.log10(v)))))}
+function pf(n){n=+n;return"$"+(n>=1?n.toLocaleString(undefined,{maximumFractionDigits:2}):sm(n))}
+function mn(n){if(n==null)return"-";return n>=1e9?"$"+(n/1e9).toFixed(2)+"B":"$"+(n/1e6).toFixed(1)+"M"}
+function pc(v){v=v||0;return'<span class="'+(v>=0?"up":"dn")+'">'+(v>=0?"+":"")+v.toFixed(2)+'%</span>'}
+/* nav */
+$("sy").innerHTML=SYM.map(function(s){return'<option value="'+s[1]+'">'+s[0]+'/USDT</option>'}).join("");
+/* TradingView chart (full widget: 1m to 1W intervals, live) */
+var TOP=["BTCUSDT","ETHUSDT","SOLUSDT","BNBUSDT","XRPUSDT","DOGEUSDT"];
+function prb(){$("pr2").innerHTML=TOP.map(function(t){return'<button class="'+(t==cur?"on":"")+'" onclick="tvLoad(\''+t+'\')">'+t.replace("USDT","")+'/USDT</button>'}).join("")}
+function fp(v){return v>=1?v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):sm(v)}
+var IV="15m",dvTimer=0,KL=[],AT=[],VF=0;
+function tvLoad(sym,dx){
+ DX=dx||null;DXT=0;cur=sym;if(!dx)$("sy").value=sym;prb();
+ var c=$("tvc");
+ if(!c.querySelector(".v3")){
+  c.innerHTML='<div class="v3"><div class="iv"></div><svg id="cnd" viewBox="0 0 360 150" preserveAspectRatio="none"></svg><div class="v3s"><canvas></canvas><div class="v3b"><div class="b3" style="--c:#2dd4bf"><h4>Volume</h4><svg id="bvol" viewBox="0 0 300 60" preserveAspectRatio="none"></svg><small id="vinf"></small></div><div class="b3" style="--c:#22c55e"><h4><span id="dpair"></span> <span id="dpx">--</span></h4><svg id="bpx" viewBox="0 0 300 60" preserveAspectRatio="none"></svg><small id="pinf"></small></div><div class="b3" style="--c:#8b5cf6"><h4>Buyers vs Sellers</h4><div class="bs"><div><b id="bn">--</b><small>Buy trades</small></div><div><b id="sln">--</b><small>Sell trades</small></div></div><div class="br"><i id="bb"></i></div><small id="binf"></small></div></div><div class="src"><b id="scn">--</b><span id="spx">--</span><small>● LIVE</small></div></div><small id="dmsg">Loading...</small></div>';
+  flow(c.querySelector("canvas"));
+  clearInterval(dvTimer);dvTimer=setInterval(function(){if(!document.hidden)dvGet()},3000);
+ }
+ c.querySelector(".iv").innerHTML=["1m","15m","1h","4h","1d","1w"].map(function(i){return'<button class="'+(i==IV?"on":"")+'" onclick="IV=\''+i+'\';tvLoad(cur)">'+i+'</button>'}).join("");
+ $("dpair").textContent=dx?dx.label:sym.replace("USDT","/USDT");
+ KL=[];AT=[];an();dvGet();
+}
+function bget(p){
+ var H=["https://data-api.binance.vision","https://api.binance.com","https://api1.binance.com"];
+ function go(i){return fetch(H[i]+"/api/v3/"+p).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if(i+1<H.length)return go(i+1);throw e})}
+ return go(0);
+}
+function dvGet(){
+ var s=cur,i=IV;
+ function same(){return s==cur&&i==IV}
+ if(DX){
+  if(Date.now()-DXT<18000&&KL.length)return;DXT=Date.now();var x=DX;
+  gtOhlc(x,i).then(function(d){if(!same())return;KL=d;an();$("dmsg").textContent="Live DEX data (GeckoTerminal). Updates every 20s. Not financial advice."}).catch(function(){if(!same()||!$("dmsg"))return;$("dmsg").textContent="Chart data for this token could not load right now. Try another interval.";if(!KL.length)$("cnd").innerHTML='<text x="180" y="78" text-anchor="middle" fill="#94a3b8" font-size="11">Waiting for live data...</text>'});
+  gtTrades(x).then(function(d){if(same()){AT=d;an()}}).catch(function(){});
+  return}
+ bget("klines?symbol="+s+"&interval="+i+"&limit=60").then(function(d){
+  if(!same())return;KL=d;an();$("dmsg").textContent="Binance live data. Updates every 3s. Not financial advice.";
+ }).catch(function(){
+  if(!same()||!$("dmsg"))return;
+  $("dmsg").textContent="Live data could not load. Open the published site in Chrome or Safari and check your internet.";
+  if(!KL.length)$("cnd").innerHTML='<text x="180" y="78" text-anchor="middle" fill="#94a3b8" font-size="11">Waiting for live data...</text>';
+ });
+ bget("aggTrades?symbol="+s+"&limit=1000").then(function(d){if(same()){AT=d;an()}}).catch(function(){});
+}
+function an(){
+ if(!$("bvol"))return;
+ $("scn").textContent=DX?DX.sym:cur.replace("USDT","");
+ if(!KL.length){$("cnd").innerHTML="";$("spx").textContent="--";$("bvol").innerHTML=$("bpx").innerHTML="";["dpx","bn","sln"].forEach(function(k){$(k).textContent="--"});$("vinf").textContent=$("pinf").textContent=$("binf").textContent="";return}
+ var c=KL.map(function(x){return+x[4]}),v=KL.map(function(x){return+x[5]}),n=c.length,lo=Math.min.apply(0,c),hi=Math.max.apply(0,c),mv=Math.max.apply(0,v)||1,av=v.reduce(function(a,b){return a+b},0)/n||1,hit=0;
+ $("bvol").innerHTML=v.map(function(x,i){var ok=x>=av*VF;if(ok)hit++;var y=x/mv*58;return'<rect x="'+i*5+'" y="'+(60-y)+'" width="3.4" height="'+y+'" fill="'+(!ok?"#ffffff22":+KL[i][4]>=+KL[i][1]?"#2dd4bf":"#8b5cf6")+'"/>'}).join("");
+ $("vinf").textContent="Last volume "+(v[n-1]/av).toFixed(1)+"x average";
+ var ma=c.map(function(p,i){var q=c.slice(Math.max(0,i-9),i+1);return q.reduce(function(a,b){return a+b},0)/q.length});
+ function pt(a){return a.map(function(p,i){return(i*300/(n-1)).toFixed(1)+","+(56-(p-lo)/((hi-lo)||1)*52).toFixed(1)}).join(" ")}
+ $("bpx").innerHTML='<polyline points="'+pt(ma)+'" fill="none" stroke="#fbbf24" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/><polyline points="'+pt(c)+'" fill="none" stroke="#22c55e" stroke-width="2" vector-effect="non-scaling-stroke"/>';
+ var H=Math.max.apply(0,KL.map(function(k){return+k[2]})),L=Math.min.apply(0,KL.map(function(k){return+k[3]}));
+ function Y(p){return 145-(p-L)/((H-L)||1)*140}
+ $("cnd").innerHTML=KL.map(function(k,i){var o=+k[1],q=+k[4],col=q>=o?"#22c55e":"#ef4444",X=i*360/n+3;return'<path d="M'+X+' '+Y(+k[2])+'V'+Y(+k[3])+'" stroke="'+col+'"/><rect x="'+(X-2)+'" y="'+Y(Math.max(o,q))+'" width="4" height="'+Math.max(1,Math.abs(Y(o)-Y(q)))+'" fill="'+col+'"/>'}).join("");
+ $("spx").textContent="$"+fp(c[n-1]);
+ var ch=(c[n-1]/+KL[0][1]-1)*100;
+ $("dpx").innerHTML="$"+fp(c[n-1])+' <em style="color:'+(ch>=0?"#22c55e":"#ef4444")+'">'+(ch>=0?"+":"")+ch.toFixed(2)+"%</em>";
+ $("pinf").textContent=(c[n-1]>=ma[n-1]?"Above":"Below")+" MA 10 (yellow)";
+ var sell=AT.filter(function(t){return t.m}).length,buy=AT.length-sell,pc=AT.length?buy/AT.length*100:50;
+ $("bn").textContent=buy;$("sln").textContent=sell;$("bb").style.width=pc+"%";
+ $("binf").textContent="Last "+AT.length+" trades · "+Math.round(pc)+"% buy";
+}
+function flow(cv){
+ var x=cv.getContext("2d");
+ function at(p,q){var m=1-q;return[0,1].map(function(k){return m*m*m*p[k]+3*m*m*q*p[2+k]+3*m*q*q*p[4+k]+q*q*q*p[6+k]})}
+ function draw(t){
+  if(!cv.isConnected)return;
+  var w=cv.clientWidth,h=cv.clientHeight,d=window.devicePixelRatio||1,b=cv.getBoundingClientRect(),bx=cv.nextElementSibling.children,sr=cv.parentNode.querySelector(".src").getBoundingClientRect();
+  if(cv.width!=Math.round(w*d)||cv.height!=Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
+  x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
+  var sx=sr.right-b.left,sy=sr.top-b.top+sr.height/2;
+  ["#2dd4bf","#22c55e","#8b5cf6"].forEach(function(col,i){
+   var r=bx[i].getBoundingClientRect(),ex=r.left-b.left,ey=r.top-b.top+r.height/2;
+   for(var j=-2;j<=2;j++){
+    var y0=sy+(i-1)*sr.height*.28+j*3,y1=ey+j*7,m=(sx+ex)/2,p=[sx,y0,m,y0,m,y1,ex,y1];
+    x.strokeStyle=x.fillStyle=col;x.lineWidth=1.2;x.globalAlpha=.6;x.beginPath();x.moveTo(sx,y0);x.bezierCurveTo(m,y0,m,y1,ex,y1);x.stroke();
+    var q=at(p,(t/1800+i*.33+(j+2)*.17)%1);x.globalAlpha=1;x.beginPath();x.arc(q[0],q[1],2,0,7);x.fill();
+   }
+  });
+  requestAnimationFrame(draw);
+ }
+ requestAnimationFrame(draw);
+}
+/* markets */
+function myRows(){return MY_MEMES.map(function(c){var av=c.logo?'<img src="'+c.logo+'" alt="">':'<span class="av">'+c.symbol.charAt(0)+'</span>';return'<tr class="r"><td><div class="cn">'+av+c.name+' <small>'+c.symbol+'</small> <span class="tag" style="font-size:10px;background:#1c1406;color:#f59e0b">OWN PROJECT · AD</span></div></td><td class="mono">'+pf(c.price)+'</td><td class="mono">'+pc(c.chg)+'</td><td class="mono">'+mn(c.mcap)+'</td><td class="mono">'+mn(c.vol)+'</td></tr>'}).join("")}
+var NM={BTC:"Bitcoin",ETH:"Ethereum",SOL:"Solana",BNB:"BNB",XRP:"XRP",DOGE:"Dogecoin",ADA:"Cardano",AVAX:"Avalanche",LINK:"Chainlink",UNI:"Uniswap",AAVE:"Aave",POL:"Polygon",DOT:"Polkadot",LTC:"Litecoin",TRX:"TRON",TON:"Toncoin",NEAR:"NEAR",SUI:"Sui",APT:"Aptos",ARB:"Arbitrum",OP:"Optimism",INJ:"Injective",SHIB:"Shiba Inu",PEPE:"Pepe",WIF:"dogwifhat",BONK:"Bonk",FLOKI:"Floki"};
+var CGC=null,CGT=0;
+function cgGet(){
+ if(CGC&&Date.now()-CGT<3e5)return Promise.resolve(CGC);
+ return fetch("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&price_change_percentage=24h").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){CGC=a;CGT=Date.now();return a}).catch(function(){CGT=Date.now()-24e4;return CGC})
+}
+function bmk(){
+ return bget("ticker/24hr?symbols="+encodeURIComponent(JSON.stringify(SYM.map(function(x){return x[1]})))).then(function(a){
+  return a.map(function(t){var k=t.symbol.replace("USDT","");return{symbol:k.toLowerCase(),name:NM[k]||k,image:"",current_price:+t.lastPrice,price_change_percentage_24h:+t.priceChangePercent,total_volume:+t.quoteVolume,market_cap:null}})})
+}
+function cim(c){return c.image?'<img src="'+esc(c.image)+'" alt="" onerror="this.style.display=\'none\'">':'<span class="av">'+esc((c.symbol||"?").charAt(0).toUpperCase())+'</span>'}
+function mrows(a){return a.map(function(c){var m=SYM.filter(function(x){return x[0]==c.symbol.toUpperCase()})[0];return'<tr class="r" onclick="'+(m?"tvLoad('"+m[1]+"');location.hash='#trade'":"")+'"><td><div class="cn">'+cim(c)+esc(c.name)+' <small>'+esc(c.symbol.toUpperCase())+'</small></div></td><td class="mono">'+pf(c.current_price)+'</td><td class="mono">'+pc(c.price_change_percentage_24h)+'</td><td class="mono">'+mn(c.market_cap)+'</td><td class="mono">'+mn(c.total_volume)+'</td></tr>'}).join("")}
+function hsp(){bget("klines?symbol=BTCUSDT&interval=1h&limit=168").then(function(k){var p=k.map(function(x){return+x[4]}),mx=Math.max.apply(0,p),mi=Math.min.apply(0,p),Q=p.map(function(v,i){return(i/(p.length-1)*400).toFixed(1)+","+(112-(v-mi)/(mx-mi||1)*104).toFixed(1)});$("hs").innerHTML='<defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f59e0b" stop-opacity=".35"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></linearGradient></defs><path d="M0,120 L'+Q.join(" L")+' L400,120Z" fill="url(#hg)"/><path d="M'+Q.join(" L")+'" fill="none" stroke="#f59e0b" stroke-width="2"/>'}).catch(function(){})}
+var CURCAT="";function lm(cat){cat=cat||"";CURCAT=cat;$("mk1").classList.toggle("on",!cat);$("mk2").classList.toggle("on",!!cat);$("mdex").style.display=cat?"block":"none";if(cat)mdx();
+ if(cat){
+  fetch("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category="+cat+"&order=market_cap_desc&per_page=20&page=1&price_change_percentage=24h").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){$("tb").innerHTML=myRows()+mrows(d.slice(0,10))}).catch(function(){$("tb").innerHTML=myRows()+'<tr><td colspan="5" style="text-align:center;color:#888">Live meme coin prices could not load right now. See the live DEX list below.</td></tr>'});
+  return}
+ Promise.all([bmk().catch(function(){return null}),cgGet().catch(function(){return null})]).then(function(r){
+  var b=r[0],g=r[1],d;
+  if(b){d=b.map(function(c){var x=g&&g.filter(function(y){return y.symbol==c.symbol})[0];if(x){c.image=x.image;c.market_cap=x.market_cap;c.name=x.name}return c});d.sort(function(p,q){return(q.market_cap||0)-(p.market_cap||0)||q.total_volume-p.total_volume})}
+  else if(g)d=g;else throw 0;
+  var MAIN=["btc","eth","bnb","xrp","sol","doge"],sh=d.filter(function(c){return MAIN.indexOf(c.symbol)>-1}).slice(0,6);
+  $("tb").innerHTML=mrows(sh);
+  if($("mst"))$("mst").textContent="Prices refresh every 1 minute · Updated "+new Date().toLocaleTimeString()+(b?" · Binance live":" · CoinGecko");
+  pvw(d);$("tk").innerHTML=(function(){var h=d.slice(0,12).map(function(c){var v=c.price_change_percentage_24h||0;return'<span>'+c.symbol.toUpperCase()+' '+pf(c.current_price)+' <b class="'+(v>=0?"up":"dn")+'">'+(v>=0?"+":"")+v.toFixed(2)+'%</b></span>'}).join("");return h+h})();
+  var g1=function(x){return d.filter(function(c){return c.symbol==x})[0]};
+  var bt=g1("btc");if(bt){$("hp").textContent=pf(bt.current_price);$("h24").innerHTML=pc(bt.price_change_percentage_24h)}
+  ["btc","eth","sol"].forEach(function(x,i){var c=g1(x);if(c)$("m"+(i+1)).textContent=pf(c.current_price)})
+ }).catch(function(){if(!$("tb").querySelector(".cn"))$("tb").innerHTML='<tr><td colspan="5" style="text-align:center;color:#888">Live market data could not load. Retrying automatically...</td></tr>'})
+}
+/* ===== Chart search: Binance pairs + any DEX token (GeckoTerminal) + site sections ===== */
+var DX=null,DXT=0,BL=null,CQT=0,CQN=0;
+var SECS=[["Live chart & coin search","#trade","chart candles volume search"],["Markets (main coins)","#markets","markets bitcoin ethereum price"],["Meme coins","#markets","meme coins doge pepe shib"],["New launches","#launches","new launches dex pools"],["VIP coin list","#picks","vip picks list coins"],["Red Folder news","#news","news events rates inflation"],["Token safety checker","#checker","safety scan honeypot rug contract"],["India crypto tax calculator","#tax","tax india vda"],["Sponsored projects","#sponsors","sponsored ads"],["About","#about","about team research"],["Why join us","#why","why join benefits"],["Our new project","#project","project coming soon"],["Sign up","#signup","sign up register account"],["Contact","#contact","contact support email"]];
+var GTF={"1m":["minute",1],"15m":["minute",15],"1h":["hour",1],"4h":["hour",4],"1d":["day",1],"1w":["day",1]};
+function gtOhlc(x,i){var f=GTF[i]||GTF["15m"];return fetch("https://api.geckoterminal.com/api/v2/networks/"+x.net+"/pools/"+x.addr+"/ohlcv/"+f[0]+"?aggregate="+f[1]+"&limit=60&currency=usd").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var a=((j.data||{}).attributes||{}).ohlcv_list||[];if(!a.length)throw 0;return a.slice().reverse().map(function(k){return[k[0]*1000,k[1],k[2],k[3],k[4],k[5]]})})}
+function gtTrades(x){return fetch("https://api.geckoterminal.com/api/v2/networks/"+x.net+"/pools/"+x.addr+"/trades").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return(j.data||[]).map(function(t){return{m:(t.attributes||{}).kind=="sell"}})})}
+function blist(){if(BL)return Promise.resolve(BL);return bget("ticker/price").then(function(a){BL=a.map(function(t){return t.symbol}).filter(function(x){return/USDT$/.test(x)&&!/(UP|DOWN|BULL|BEAR)USDT$/.test(x)});return BL}).catch(function(){BL=SYM.map(function(x){return x[1]});return BL})}
+function csq(){
+ clearTimeout(CQT);var q=$("cq").value.trim(),box=$("cr");
+ if(q.length<2){box.style.display="none";return}
+ CQT=setTimeout(function(){
+  var my=++CQN,U=q.toUpperCase().replace(/[^A-Z0-9]/g,"");
+  var a=U?blist().then(function(l){return l.filter(function(x){return x.replace("USDT","").indexOf(U)==0}).sort(function(x,y){return x.length-y.length}).slice(0,6)}).catch(function(){return[]}):Promise.resolve([]);
+  var b=fetch("https://api.geckoterminal.com/api/v2/search/pools?query="+encodeURIComponent(q)+"&include=base_token&page=1").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+   var inc={};(j.included||[]).forEach(function(i){inc[i.id]=i.attributes});var seen={},out=[];
+   (j.data||[]).forEach(function(p){var at=p.attributes||{},rel=p.relationships||{},net=((rel.network||{}).data||{}).id||"",rb=(rel.base_token||{}).data,bt=(rb&&inc[rb.id])||{},sy=bt.symbol||String(at.name||"").split(" / ")[0],key=net+(rb?rb.id:at.address);
+    if(seen[key]||!(+at.reserve_in_usd>=1000))return;seen[key]=1;
+    out.push({net:net,addr:at.address,label:at.name,sym:sy,price:+at.base_token_price_usd,chg:at.price_change_percentage?+at.price_change_percentage.h24:null,liq:+at.reserve_in_usd,img:(bt.image_url&&bt.image_url!="missing.png")?bt.image_url:""})});
+   out.sort(function(x,y){return y.liq-x.liq});return out.slice(0,8)}).catch(function(){return[]});
+  Promise.all([a,b]).then(function(r){
+   if(my!=CQN)return;var h="",ql=q.toLowerCase();
+   SECS.filter(function(x){return(x[0]+" "+x[2]).toLowerCase().indexOf(ql)>-1}).slice(0,3).forEach(function(x){h+='<div class="ci" onclick="css(\''+x[1]+'\')"><span>🔗</span><div>'+esc(x[0])+'<small>Jump to this section</small></div><em>Site</em></div>'});
+   r[0].forEach(function(x){var n=x.replace("USDT","");h+='<div class="ci" onclick="csb(\''+x+'\')"><span class="av">'+esc(n.charAt(0))+'</span><div>'+esc(n)+'/USDT<small>'+esc(NM[n]||"Binance spot")+'</small></div><em>Live</em></div>'});
+   r[1].forEach(function(x){h+='<div class="ci" data-n="'+esc(x.net)+'" data-a="'+esc(x.addr)+'" data-l="'+esc(x.label)+'" data-s="'+esc(x.sym)+'" onclick="csd(this)">'+(x.img?'<img src="'+esc(x.img)+'" alt="" onerror="this.style.display=\'none\'">':'<span class="av">'+esc(String(x.sym).charAt(0))+'</span>')+'<div>'+esc(x.label)+'<small>'+esc(CL[x.net]||String(x.net).toUpperCase())+' · liquidity '+mk(x.liq)+'</small></div><em>'+pf(x.price)+'<br>'+pc(x.chg)+'</em></div>'});
+   box.innerHTML=h||'<div class="ci"><div>No results. Try another name, symbol or contract address.</div></div>';box.style.display="block"})
+ },350)
+}
+function csx(){$("cq").value="";$("cr").style.display="none"}
+function csb(x){csx();tvLoad(x)}
+function csd(e){var d=e.dataset;csx();tvLoad("DEX:"+d.a,{net:d.n,addr:d.a,label:d.l,sym:d.s})}
+function css(h){csx();location.hash=h}
+document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest(".sr"))$("cr").style.display="none"});
+/* VIP picks */
+var PH=[0,1,2,3].map(function(){return{coin:"••••",entry:"0.00 – 0.00",target:"0.00",stop:"0.00",note:"VIP only"}});
+function rp(){
+ var R=VIP?PICKS:PH;
+ $("pk").innerHTML=(VIP&&!R.length)?'<tr><td colspan="5" style="text-align:center;color:#aaa">The next list is being prepared. Check the countdown above.</td></tr>':R.map(function(p){return'<tr><td><b>'+esc(p.coin)+'</b></td><td class="mono">'+esc(p.entry)+'</td><td class="mono up">'+esc(p.target)+'</td><td class="mono dn">'+esc(p.stop)+'</td><td style="color:#aaa">'+esc(p.note)+'</td></tr>'}).join("");
+ $("vp").classList.toggle("lock",!VIP)
+}
+function cdw(){
+ var P=3*864e5,n=Date.now(),nx=CYCLE_START+Math.max(1,Math.ceil((n-CYCLE_START)/P))*P,t=Math.max(0,nx-n),
+ d=Math.floor(t/864e5),h=Math.floor(t%864e5/36e5),m=Math.floor(t%36e5/6e4),s=Math.floor(t%6e4/1e3);
+ $("cdn").innerHTML=[[d,"days"],[h,"hrs"],[m,"min"],[s,"sec"]].map(function(x){return'<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join("")
+}
+/* modals */
+function om(i){$(i).classList.add("on")}function cm(i){$(i).classList.remove("on")}
+if($("ad"))$("ad").textContent=PAY_ADDRESS;
+function cpy(){try{navigator.clipboard.writeText(PAY_ADDRESS);$("vm").style.color="#22c55e";$("vm").textContent="Address copied"}catch(e){}}
+function pay(){
+ var e=$("ve").value.trim(),t=$("vt").value.trim(),m=$("vm");
+ if(!/^\S+@\S+\.\S+$/.test(e)||!/^0x[a-fA-F0-9]{64}$/.test(t)){m.style.color="#ef4444";m.textContent="Enter a valid email and the full transaction ID (66 characters, starts with 0x)";return}
+ if(!API){m.style.color="#f59e0b";m.textContent="Verification is not set up yet. Please email "+SUPPORT_EMAIL+" with your transaction ID.";return}
+ vipClaim(t,m)
+}
+function sendC(){var m=$("cs2"),n=$("cn").value,e=$("ce").value,t=$("cm").value;if(!n||!e||!t){m.style.color="#ef4444";m.textContent="Fill all fields";return}
+ if(!CONTACT_URL){m.style.color="#f59e0b";m.textContent="Opening your email app...";location.href="mailto:"+SUPPORT_EMAIL+"?subject="+encodeURIComponent("Message from "+n)+"&body="+encodeURIComponent(t+"\n\nReply to: "+e);return}
+ fetch(CONTACT_URL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({name:n,email:e,message:t})}).then(function(r){if(!r.ok)throw 0;m.style.color="#22c55e";m.textContent="Thanks! We will get back to you."}).catch(function(){m.style.color="#ef4444";m.textContent="Could not send. Please email "+SUPPORT_EMAIL+"."})}
+/* wallet */
+async function conn(){
+ var e=window.ethereum;
+ if(!e){alert("No wallet found. Open this site inside the MetaMask or Trust Wallet app browser.");return}
+ try{var a=await e.request({method:"eth_requestAccounts"});$("wb").textContent=a[0].slice(0,6)+"..."+a[0].slice(-4)}catch(x){}
+}
+/* ===== EDIT THESE (new features) ===== */
+var SUPPORT_EMAIL="novacoinin2026@gmail.com";
+var SIGNUP_ENDPOINT=API?API+"/signup":"",REQUEST_URL=API?API+"/verify":"",CONTACT_URL=API?API+"/contact":""; /* e.g. a Formspree / Supabase URL that receives signups */
+var MY_MEMES=[ /* your own meme coins, shown first in Markets > Meme Coins: {name:"Coin Name",symbol:"SYM",price:0.000123,chg:12.5,mcap:5000000,vol:800000,logo:"https://...(optional)"} */
+];
+var ALERTS=[]; /* loaded from the server (publish with the admin call in SETUP.md) */
+/* ====================================== */
+function tp(){$("pn").classList.toggle("on")}
+document.addEventListener("click",function(e){var p=$("pn");if(p.classList.contains("on")&&!p.contains(e.target)&&!$("wb").contains(e.target))p.classList.remove("on")});
+/* country codes */
+var DC="AF93,AL355,DZ213,AS1684,AD376,AO244,AI1264,AG1268,AR54,AM374,AW297,AU61,AT43,AZ994,BS1242,BH973,BD880,BB1246,BY375,BE32,BZ501,BJ229,BM1441,BT975,BO591,BA387,BW267,BR55,IO246,BN673,BG359,BF226,BI257,KH855,CM237,CA1,CV238,KY1345,CF236,TD235,CL56,CN86,CO57,KM269,CG242,CD243,CK682,CR506,CI225,HR385,CU53,CW599,CY357,CZ420,DK45,DJ253,DM1767,DO1809,EC593,EG20,SV503,GQ240,ER291,EE372,SZ268,ET251,FK500,FO298,FJ679,FI358,FR33,GF594,PF689,GA241,GM220,GE995,DE49,GH233,GI350,GR30,GL299,GD1473,GP590,GU1671,GT502,GG44,GN224,GW245,GY592,HT509,HN504,HK852,HU36,IS354,IN91,ID62,IR98,IQ964,IE353,IM44,IL972,IT39,JM1876,JP81,JE44,JO962,KZ7,KE254,KI686,KW965,KG996,LA856,LV371,LB961,LS266,LR231,LY218,LI423,LT370,LU352,MO853,MG261,MW265,MY60,MV960,ML223,MT356,MH692,MQ596,MR222,MU230,MX52,FM691,MD373,MC377,MN976,ME382,MS1664,MA212,MZ258,MM95,NA264,NR674,NP977,NL31,NC687,NZ64,NI505,NE227,NG234,KP850,MK389,NO47,OM968,PK92,PW680,PS970,PA507,PG675,PY595,PE51,PH63,PL48,PT351,PR1787,QA974,RE262,RO40,RU7,RW250,WS685,SM378,ST239,SA966,SN221,RS381,SC248,SL232,SG65,SK421,SI386,SB677,SO252,ZA27,KR82,SS211,ES34,LK94,SD249,SR597,SE46,CH41,SY963,TW886,TJ992,TZ255,TH66,TL670,TG228,TO676,TT1868,TN216,TR90,TM993,TC1649,TV688,UG256,UA380,AE971,GB44,US1,UY598,UZ998,VU678,VA39,VE58,VN84,VG1284,VI1340,YE967,ZM260,ZW263".split(",");
+var RN;try{RN=new Intl.DisplayNames(["en"],{type:"region"})}catch(x){}
+var MYC=((navigator.language||"").split("-")[1]||"").toUpperCase();
+$("cc2").innerHTML=DC.map(function(s){var c=s.slice(0,2),n=s.slice(2),f=String.fromCodePoint(127397+c.charCodeAt(0),127397+c.charCodeAt(1));return'<option value="'+n+'"'+(c==MYC?" selected":"")+'>'+f+" "+(RN?RN.of(c):c)+" +"+n+'</option>'}).join("");
+function stab(n){$("t1").classList.toggle("on",n==1);$("t2").classList.toggle("on",n==2);$("se").style.display=n==1?"block":"none";$("sp").classList.toggle("on",n==2)}
+function su(){
+ var m=$("sm2"),ph=$("t2").classList.contains("on"),v=ph?$("sn").value.replace(/\D/g,""):$("se").value.trim();
+ if(ph?(v.length<6||v.length>14):!/^\S+@\S+\.\S+$/.test(v)){m.style.color="#ef4444";m.textContent=ph?"Enter a valid phone number":"Enter a valid email address";return}
+ var d={type:ph?"phone":"email",value:ph?"+"+$("cc2").value+v.replace(/^0+/,""):v,time:new Date().toISOString()};
+ if(!SIGNUP_ENDPOINT){m.style.color="#f59e0b";m.textContent="Sign-up is not connected yet. Please email "+SUPPORT_EMAIL+".";return}
+ fetch(SIGNUP_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;try{localStorage.setItem("tl_acct",JSON.stringify(d))}catch(x){}m.style.color="#22c55e";m.textContent="You're in! We'll contact you at "+d.value}).catch(function(){m.style.color="#ef4444";m.textContent="Sign-up failed. Please try again."})
+}
+/* wallets */
+function sw(a){$("wb").textContent=a.slice(0,6)+"..."+a.slice(-4);$("ws").style.display="none";$("wd").style.display="block";$("wad").textContent=a}
+function wx(){$("wb").textContent="Wallet";$("ws").style.display="block";$("wd").style.display="none"}
+async function wc(k){
+ var m=$("wm"),u=location.href,mob=/Android|iPhone|iPad/i.test(navigator.userAgent),E=window.ethereum,pv=null;
+ m.style.color="#f59e0b";
+ try{
+  if(k=="ph"){var s=window.solana;
+   if(s&&s.isPhantom){var r=await s.connect();sw(r.publicKey.toString());return}
+   if(mob){location.href="https://phantom.app/ul/browse/"+encodeURIComponent(u)+"?ref="+encodeURIComponent(location.origin);return}
+   m.style.color="#ef4444";m.textContent="Phantom not detected. Install the extension, then reload.";return}
+  if(E){var ps=E.providers||[E];
+   pv=ps.filter(function(p){return k=="mm"?(p.isMetaMask&&!p.isTrust&&!p.isCoinbaseWallet):k=="tw"?(p.isTrust||p.isTrustWallet):k=="cb"?p.isCoinbaseWallet:1})[0]||(k=="in"?E:null)}
+  if(!pv){
+   if(mob&&k!="in"){location.href=k=="mm"?"https://metamask.app.link/dapp/"+u.replace(/^https?:\/\//,""):k=="tw"?"https://link.trustwallet.com/open_url?coin_id=60&url="+encodeURIComponent(u):"https://go.cb-w.com/dapp?cb_url="+encodeURIComponent(u);return}
+   m.style.color="#ef4444";m.textContent="Wallet not detected. Install it (or open this site in the wallet app browser), then try again.";return}
+  var a=await pv.request({method:"eth_requestAccounts"});PV_=pv;sw(a[0])
+ }catch(e){m.style.color="#ef4444";m.textContent="Connection cancelled"}
+}
+/* ===== NOVA:START Nova support assistant (rule-based answers, no external AI service) ===== */
+function nvLeft(){var t=OFFER_END-Date.now();if(t<=0)return"";return Math.floor(t/864e5)+" days "+Math.floor(t%864e5/36e5)+" hours"}
+function nvPrice(){return Date.now()<OFFER_END?"Right now VIP costs $"+OFFER_PRICE+" for 1 month. This Christmas offer 🎄 ends on Jan 1 (about "+nvLeft()+" left). After that the regular price is $"+FULL_PRICE+" for 1 month.":"VIP costs $"+FULL_PRICE+" for 1 month. The $"+OFFER_PRICE+" launch offer has ended."}
+var NV_VIP={t:"🔓 Get VIP",fn:function(){om("mv")}},NV_TERMS={t:"📄 Read Terms",fn:function(){om("mt")}};
+var NV_DEF=["What is VIP?","Price","How to pay","Is it guaranteed?"];
+var KB=[
+{k:["who are you","are you a bot","are you ai","are you human","your name","real person","robot"],a:function(){return"I'm Nova, NovaCoin's automated assistant 🤖. I answer from our site rules (VIP, price, payment, alerts). I'm not a human and I can't give financial advice."},q:["What is VIP?","Contact"]},
+{k:["rule","rules","terms","conditions","how it works","everything","explain all","summary"],a:function(){return"Quick rules:\n• VIP lasts as long as the plan you pay for (1, 3 or 12 months), from the day your payment confirms.\n• Price: $"+OFFER_PRICE+" until Jan 1, then $"+FULL_PRICE+" for 1 month.\n• Pay by UPI. Payments are checked by hand.\n• VIP members see our screened coin list (refreshed every 3 days) and the coin name in alerts.\n• Live markets and new launches are free, but they are not our picks and not guaranteed.\n• Nothing here is financial advice and no profit is guaranteed."},q:[NV_TERMS,NV_VIP,"Is it guaranteed?"]},
+{k:["restore","not unlocked","didn't unlock","didnt unlock","not unlock","doesn't unlock","new phone","new device","lost vip","login","log in","pending","paid but","already paid","still locked"],a:function(){return"Already paid? Tap Get VIP, enter the same email and your UPI reference (UTR), and VIP comes back on any device. Pending payments unlock after we approve them. If a successful payment still doesn't unlock, email "+SUPPORT_EMAIL+" and we'll fix it or refund you."},q:[NV_VIP,"Contact"]},
+{k:["refund","cancel","chargeback"],a:function(){return"If your VIP doesn't unlock after a successful payment, email "+SUPPORT_EMAIL+" and we will fix it or refund your payment."},q:[NV_TERMS,"Contact"]},
+{k:["pay","payment","usdt","bep20","bnb","txid","transaction","transfer","send money","buy vip","purchase","upi","card","bank"],a:function(){return"Tap Get VIP and enter your email. Pay to the UPI ID shown there, or send us a message there (card / wallet users) or email "+SUPPORT_EMAIL+". We check the payment by hand and approve your VIP."},q:[NV_VIP,"Price"]},
+{k:["price","cost","how much","fee","charge","offer","discount","jan 1","jan1","january","deadline","49","$5","dollar","usd","cheap","expensive","limited"],a:nvPrice,q:[NV_VIP,"What happens after 1 month?","How to pay"]},
+{k:["renew","after 1 month","after a month","month ends","month end","expire","expires","expiry","30 days","one month","1 month","next month","after month"],a:function(){return"VIP lasts the plan length you paid for (1, 3 or 12 months), with alerts for that whole time. After that it locks again. There is no auto-charge; to continue you pay again at the price valid that day (after Jan 1 that is $"+FULL_PRICE+" for 1 month)."},q:[NV_VIP,"Price"]},
+{k:["wallet","metamask","trust","coinbase","phantom","connect"],a:function(){return"Tap Connect Wallet at the top and choose MetaMask, Trust Wallet or Coinbase Wallet. On mobile it opens the site inside your wallet app. Phantom can connect, but it's a Solana wallet and can't pay USDT on BNB Chain; pay from another wallet or send manually and paste the TXID."},q:["How to pay",NV_VIP]},
+{k:["alert","notification","notify","notif","bell","pop up","popup"],a:function(){return"When we publish a standout coin you get a 🔔 alert. Free visitors see that an alert exists but the coin name is hidden; VIP members see the name, for the whole length of their plan. Tap Enable alerts in the VIP section to get browser notifications while the site is open."},q:[NV_VIP,"What is the VIP list?"]},
+{k:["special coin","vip list","picks","entry","target","stop","buy coin","which coin","top coin","best coin","recommend","signal","list every","3 days","three days","next list","countdown"],a:function(){return"The VIP list is our automatically screened shortlist, refreshed every 3 days (see the countdown in the VIP section). Each coin comes with an entry zone, target and stop. These are automatic screening results, not buy/sell orders and not advice. You decide, and you carry the risk."},q:[NV_VIP,"Is it guaranteed?","Price"]},
+{k:["normal coin","free coin","market","markets","new launch","launches","live","chart","dex","meme","always","updating","free"],a:function(){return"Live charts, Markets and New Launches are free and keep updating all the time, and new DEX launches appear automatically. This is raw market data, not our recommendation and not guaranteed. Only the VIP list is our automatically screened shortlist, and even that is never guaranteed."},q:["What is VIP?","Is it guaranteed?"]},
+{k:["guarantee","guaranteed","sure","profit","safe","scam","risk","loss","lose","legit","fraud"],a:function(){return"No. We do not guarantee profit on any coin. Crypto, especially meme coins, is very risky and prices can drop fast. Our lists and alerts are automatic screening results, not financial advice. Never invest more than you can afford to lose, and do your own research."},q:[NV_TERMS,"What is VIP?"]},
+{k:["own project","your project","own coin","your coin","interest","disclosure","sponsored","advert"],a:function(){return"We may hold a financial interest in some projects, including our own. Our own project is always labeled OWN PROJECT · AD. That is promotion, not independent research."},q:[NV_TERMS,"Is it guaranteed?"]},
+{k:["sign up","signup","register","account","otp","code","verify","verification","email","phone"],a:function(){return"Sign up is free: enter your email or phone, we send a 6-digit code (valid 10 minutes), and you're in. Signing up does not give VIP; VIP is a separate 1-month membership."},q:["What is VIP?","Price"]},
+{k:["contact","support","human","agent","email us","telegram","help me","complain","call"],a:function(){return"You can reach our team at "+SUPPORT_EMAIL+" or use the contact form on this page. We reply to every support email within 2 business days."},q:["What is VIP?"]},
+{k:["where","location","country","india","goa","company","address","licen","legal","regulated"],a:function(){return"NovaCoin is based in Panaji, Goa, India, and is open to members worldwide, subject to your local laws. You are responsible for following the laws of your country."},q:[NV_TERMS,"Contact"]},
+{k:["vip","member","membership","benefit","join","what do i get","unlock","special","premium"],a:function(){return"VIP is our 1-month membership. VIP members get:\n✅ Our screened 3-coin list (price, market cap, volume), refreshed every 3 days\n✅ The coin name in every new alert (free visitors see it hidden)\n"+(Date.now()<OFFER_END?"Now $"+OFFER_PRICE+" until Jan 1, then $"+FULL_PRICE+".":"$"+FULL_PRICE+" for 1 month.")+" Nothing is guaranteed."},q:[NV_VIP,"Price","How to pay","Is it guaranteed?"]},
+{k:["thanks","thank you","thx","bye","great","nice","cool"],a:function(){return"You're welcome! 😊 Ask me anything else about VIP, price or payment."},q:NV_DEF},
+{k:["hi","hello","hey","hlo","hii","namaste"],a:function(){return"Hi! 👋 I'm Nova. Ask me about VIP, price, payment or alerts."},q:NV_DEF}
+];
+function nvMatch(q){var best=null,bs=0;KB.forEach(function(e){var s=0;e.k.forEach(function(w){if(/^\w{1,3}$/.test(w)?new RegExp("\\b"+w+"\\b").test(q):q.indexOf(w)>-1)s++});if(s>bs){bs=s;best=e}});return best}
+function addm(t,c){var d=document.createElement("div");d.className="mg "+c;d.textContent=t;$("chm").appendChild(d);$("chm").scrollTop=1e9;return d}
+function nvChips(a){var b=$("chq");b.innerHTML="";(a||[]).forEach(function(it,i){var x=document.createElement("button");x.textContent=typeof it=="string"?it:it.t;x.style.animationDelay=i*70+"ms";x.onclick=function(){if(typeof it=="string")chs(it);else it.fn()};b.appendChild(x)})}
+function nvSay(t,q){var ty=addm("","b ty");ty.innerHTML="<span></span><span></span><span></span>";$("chm").scrollTop=1e9;setTimeout(function(){ty.remove();addm(t,"b");nvChips(q)},450+Math.min(t.length*5,900))}
+function chs(t){t=(t||$("chi2").value).trim().slice(0,200);if(!t)return;$("chi2").value="";addm(t,"u");$("chq").innerHTML="";var e=nvMatch(t.toLowerCase());
+ if(e)nvSay(e.a(),e.q);else nvSay("Hmm, I'm not sure about that one 🤔. Try one of these, or email "+SUPPORT_EMAIL+" and our team will reply.",NV_DEF.concat(["Contact"]))}
+function nbx(){$("nb").classList.remove("on");try{sessionStorage.setItem("tl_nb","1")}catch(x){}}
+function tch(){var c=$("chx"),o=!c.classList.contains("on");c.classList.toggle("on",o);$("chb").classList.toggle("open",o);if(o){nbx();$("bdg").style.display="none";if(!$("chm").children.length)nvSay("Hi! 👋 I'm Nova, NovaCoin's automated assistant. I know our VIP rules, prices, payments and alerts. What would you like to know?",NV_DEF.concat(["Contact"]));setTimeout(function(){$("chi2").focus()},300)}}
+setTimeout(function(){var s;try{s=sessionStorage.getItem("tl_nb")}catch(x){}if(!s&&!$("chx").classList.contains("on")){$("nb").classList.add("on");setTimeout(function(){$("nb").classList.remove("on")},14000)}},7000);
+/* ===== NOVA:END ===== */
+
+/* alerts */
+function ral(){
+ $("al").innerHTML='<div class="ah"><span class="bell">🔔</span><b>Live VIP Alerts</b><span class="liv">LIVE</span><button class="btn bw" onclick="ena()">Enable alerts</button></div>'+ALERTS.map(function(a){return'<div class="ai"><span class="dot"></span><b class="'+(VIP?"":"bl")+'">'+esc(a.coin)+'</b><span>'+esc(a.note)+'</span><em>'+esc(a.time)+'</em></div>'}).join("")
+}
+function ena(){if(!("Notification" in window)){alert("Notifications are not supported in this browser.");return}Notification.requestPermission().then(function(p){if(p=="granted")new Notification("NovaCoin alerts enabled",{body:"You'll be notified of new alerts while the site is open."})})}
+function toast(){
+ var a=ALERTS[0],last;if(!a)return;try{last=localStorage.getItem("tl_seen")}catch(x){}
+ if(String(a.id)==last)return;
+ var t=$("ts");t.textContent="🔔 New meme coin alert! "+(VIP?esc(a.coin):"Unlock VIP to see the coin.");t.classList.add("on");
+ try{localStorage.setItem("tl_seen",a.id)}catch(x){}
+ setTimeout(function(){t.classList.remove("on")},7000)
+}
+/* signup (top panel "" and bottom form "b") */
+$("cc2b").innerHTML=$("cc2").innerHTML;
+function stab(n,p){p=p||"";$("t1"+p).classList.toggle("on",n==1);$("t2"+p).classList.toggle("on",n==2);$("se"+p).style.display=n==1?"block":"none";$("sp"+p).classList.toggle("on",n==2)}
+function ors(p){var o=$("so"+p),b=$("sbt"+p);if(o){o.style.display="none";o.value=""}if(b)b.textContent="Send verification code"}
+["se","sn","seb","snb"].forEach(function(id){var e=$(id);if(e)e.addEventListener("input",function(){ors(id.slice(2))})});
+function su(p){
+ p=p||"";var m=$("sm2"+p),b=$("sbt"+p),o=$("so"+p),ph=$("t2"+p).classList.contains("on"),v=ph?$("sn"+p).value.replace(/\D/g,""):$("se"+p).value.trim();
+ if(ph?(v.length<6||v.length>14):!/^\S+@\S+\.\S+$/.test(v)){m.style.color="#ef4444";m.textContent=ph?"Enter a valid phone number":"Enter a valid email address";return}
+ var d={type:ph?"phone":"email",value:ph?"+"+$("cc2"+p).value+v.replace(/^0+/,""):v.toLowerCase()};
+ if(!API){m.style.color="#f59e0b";m.textContent="Sign-up is not connected yet. Please email "+SUPPORT_EMAIL+".";return}
+ var step2=o.style.display=="block",H={"Content-Type":"application/json"};
+ b.disabled=true;m.style.color="#f59e0b";m.textContent=step2?"Verifying...":"Sending code...";
+ if(!step2){
+  api("/otp/send",{method:"POST",headers:H,body:JSON.stringify(d)}).then(function(){o.style.display="block";o.focus();b.textContent="Verify & create account";m.style.color="#22c55e";m.textContent="Code sent to "+d.value+". Enter it above (valid 10 minutes)."}).catch(function(e){m.style.color="#ef4444";m.textContent=(e&&e.error)||"Could not send the code."}).then(function(){b.disabled=false});
+  return}
+ d.code=o.value.trim();
+ api("/signup",{method:"POST",headers:H,body:JSON.stringify(d)}).then(function(){try{localStorage.setItem("tl_acct",JSON.stringify({type:d.type,value:d.value}))}catch(x){}ors(p);m.style.color="#22c55e";m.textContent="Verified! You're in. We'll contact you at "+d.value}).catch(function(e){m.style.color="#ef4444";m.textContent=(e&&e.error)||"Verification failed."}).then(function(){b.disabled=false});
+}
+/* free preview: 2 moving coins with the highest 24h volume */
+var PVS=[],PVT=0;
+function pvw(d){
+ if(!PVS.length||Date.now()-PVT>3e5){var t=d.filter(function(c){return(c.price_change_percentage_24h||0)>=1}).sort(function(x,y){return y.total_volume-x.total_volume}).slice(0,2).map(function(c){return c.symbol});if(t.length||!PVS.length){PVS=t;PVT=Date.now()}}
+ var m=PVS.map(function(k){return d.filter(function(c){return c.symbol==k})[0]}).filter(Boolean);
+ $("pv").innerHTML=m.map(function(c){return'<div><div class="cn">'+cim(c)+esc(c.name)+' <small>'+esc(c.symbol.toUpperCase())+'</small></div><div class="mono" style="margin-top:8px;font-size:20px">'+pf(c.current_price)+' '+pc(c.price_change_percentage_24h)+'</div><div style="color:var(--mu);font-size:12px">24h volume '+mn(c.total_volume)+'</div></div>'}).join("")||'<div>No strong movers right now.</div>'
+}
+/* VIP: pay 1 USDT (BEP20) from the connected wallet */
+var USDT="0x55d398326f99059fF775485246999027B3197955",PV_=null;
+async function vpay(){
+ var m=$("pm");m.style.color="#f59e0b";
+ if(!/^\S+@\S+\.\S+$/.test($("ve").value.trim())){m.style.color="#ef4444";m.textContent="Enter your email above first, so we can restore your VIP on any device.";return}
+ if(!API){m.style.color="#ef4444";m.textContent="Server is not set up yet.";return}
+ if(!/^0x[a-fA-F0-9]{40}$/.test(PAY_ADDRESS)){m.style.color="#ef4444";m.textContent="Payment address is not set yet.";return}
+ if(!PV_){m.style.color="#ef4444";m.textContent="Connect an EVM wallet (MetaMask, Trust or Coinbase) first, then try again.";$("pn").classList.add("on");return}
+ try{
+  var a=(await PV_.request({method:"eth_accounts"}))[0];
+  try{await PV_.request({method:"wallet_switchEthereumChain",params:[{chainId:"0x38"}]})}catch(e){
+   if(e&&e.code==4902)await PV_.request({method:"wallet_addEthereumChain",params:[{chainId:"0x38",chainName:"BNB Smart Chain",nativeCurrency:{name:"BNB",symbol:"BNB",decimals:18},rpcUrls:["https://bsc-dataseed.binance.org"],blockExplorerUrls:["https://bscscan.com"]}]});else throw e}
+  var data="0xa9059cbb"+PAY_ADDRESS.slice(2).toLowerCase().padStart(64,"0")+(BigInt(PP())*BigInt("1000000000000000000")).toString(16).padStart(64,"0");
+  m.textContent="Confirm the payment in your wallet...";
+  var h=await PV_.request({method:"eth_sendTransaction",params:[{from:a,to:USDT,data:data,value:"0x0"}]});
+  m.textContent="Payment sent. Waiting for confirmation...";
+  for(var i=0;i<60;i++){
+   await new Promise(function(r){setTimeout(r,3000)});
+   var rc=await PV_.request({method:"eth_getTransactionReceipt",params:[h]});
+   if(rc){if(rc.status=="0x1"){vipClaim(h,m);return}throw new Error("failed")}
+  }
+  m.textContent="Still pending. VIP unlocks after the payment confirms."
+ }catch(e){m.style.color="#ef4444";m.textContent=(e&&e.code==4001)?"Payment cancelled.":"Payment failed or was rejected."}
+}
+/* ===== Server-side VIP: a signed token is issued only after the Worker verifies the USDT payment on-chain ===== */
+var TOK=null;try{TOK=localStorage.getItem("tl_tok")}catch(x){}
+function api(p,o){return fetch(API+p,o).then(function(r){return r.json().then(function(j){if(!r.ok)throw j;return j})})}
+function loadVip(){
+ if(!API)return;
+ api(TOK?"/picks":"/alerts",{headers:TOK?{Authorization:"Bearer "+TOK}:{}}).then(function(j){
+  if(TOK){VIP=true;PICKS=j.picks||[];ln();tgr();adr()}
+  ALERTS=j.alerts||[];rp();ral();toast()
+ }).catch(function(){
+  if(TOK){TOK=null;VIP=false;PICKS=[];try{localStorage.removeItem("tl_tok")}catch(x){}rp();ral();loadVip()}
+ })
+}
+async function vipClaim(txid,m){
+ txid=txid.trim().toLowerCase();var email=$("ve").value.trim().toLowerCase();
+ m.style.color="#f59e0b";m.textContent="Verifying payment on-chain...";
+ var sig;
+ try{
+  if(!PV_)throw 0;
+  var rc=await PV_.request({method:"eth_getTransactionReceipt",params:[txid]});
+  var from=rc?rc.from:(await PV_.request({method:"eth_accounts"}))[0];
+  var hx="0x"+Array.from(new TextEncoder().encode("NovaCoin VIP\nTXID: "+txid+"\nEmail: "+email),function(b){return b.toString(16).padStart(2,"0")}).join("");
+  m.textContent="Sign the message in your wallet (free, no payment)...";
+  sig=await PV_.request({method:"personal_sign",params:[hx,from]});
+ }catch(e){m.style.color="#ef4444";m.textContent="Connect the wallet that paid and sign to unlock VIP. Do not pay again. Sent from an exchange? Email "+SUPPORT_EMAIL;return}
+ m.textContent="Verifying payment on-chain...";
+ return api("/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({txid:txid,email:email,sig:sig})}).then(function(j){
+  TOK=j.token;try{localStorage.setItem("tl_tok",TOK)}catch(x){}
+  m.style.color="#22c55e";m.textContent="VIP unlocked! 🎉";loadVip();
+  setTimeout(function(){cm("mv");location.hash="#picks"},1200)
+ }).catch(function(e){m.style.color="#ef4444";m.textContent=(e&&e.error)||"Verification failed. Try again in a minute or email "+SUPPORT_EMAIL})
+}
+
+/* ===== New launches (live from DEX Screener, demo fallback) ===== */
+var LCH="all",LD=[],LCHAINS=[["all","All"],["solana","Solana"],["bsc","BNB"],["ethereum","Ethereum"],["base","Base"]],CL={solana:"SOL",bsc:"BNB",ethereum:"ETH",base:"BASE"};
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function mk(n){n=+n||0;return n>=1e6?"$"+(n/1e6).toFixed(1)+"M":n>=1e3?"$"+(n/1e3).toFixed(1)+"K":"$"+n.toFixed(0)}
+function ago(t){var m=Math.max(1,Math.floor((Date.now()-t)/6e4));return m<60?m+"m":m<1440?Math.floor(m/60)+"h":Math.floor(m/1440)+"d"}
+function lfb(){$("lf").innerHTML=LCHAINS.map(function(c){return'<button class="'+(c[0]==LCH?"on":"")+'" onclick="LCH=\''+c[0]+'\';lfb();lr()">'+c[1]+'</button>'}).join("")}
+function lr(){
+ var d=LD.filter(function(x){return LCH=="all"||x.chain==LCH}).slice(0,8);
+ $("lb").innerHTML=d.length?d.map(function(x){
+  var av=x.img?'<img src="'+esc(x.img)+'" alt="" onerror="this.style.display=\'none\'">':'<span class="av">'+esc(x.sym).charAt(0)+'</span>';
+  return'<tr class="r'+(x.n?" nw":"")+'" data-u="'+esc(x.url)+'" onclick="if(this.dataset.u)window.open(this.dataset.u)"><td><div class="cn">'+av+esc(x.name).slice(0,22)+' <small>'+esc(x.sym).slice(0,10)+'</small> <span class="tag" style="font-size:10px">NEW</span></div></td><td class="mono">'+(CL[x.chain]||esc(x.chain))+'</td><td class="mono">'+pf(x.price)+'</td><td class="mono">'+pc(x.chg)+'</td><td class="mono">'+mk(x.liq)+'</td><td class="mono">'+mk(x.vol)+'</td><td class="mono">'+ago(x.t)+'</td></tr>'}).join(""):'<tr><td colspan="7" style="text-align:center;color:#888">No new launches on this chain right now.</td></tr>'
+}
+var GN=[["solana","solana"],["bsc","bsc"],["eth","ethereum"],["base","base"]],SEEN=null,LERR="",LDEMO=false;
+var MXS=[],MXT=0;
+function mdx(){
+ if($("mk2").classList.contains("on")!==true)return;
+ if(!MXS.length||Date.now()-MXT>3e5){var t2=LD.filter(function(x){return x.liq>=10000&&x.vol>=10000}).sort(function(a,b){return b.vol-a.vol}).slice(0,6).map(function(x){return x.id});if(t2.length||!MXS.length){MXS=t2;MXT=Date.now()}}
+ var d=MXS.map(function(k){return LD.filter(function(x){return x.id==k})[0]}).filter(Boolean);
+ $("mdx").innerHTML=d.length?d.map(function(x){
+  var av=x.img?'<img src="'+esc(x.img)+'" alt="" onerror="this.style.display=\'none\'">':'<span class="av">'+esc(x.sym).charAt(0)+'</span>';
+  return'<tr class="r" data-u="'+esc(x.url)+'" onclick="if(this.dataset.u)window.open(this.dataset.u)"><td><div class="cn">'+av+esc(x.name).slice(0,22)+' <small>'+esc(x.sym).slice(0,10)+'</small> <span class="tag" style="font-size:10px">NEW</span></div></td><td class="mono">'+(CL[x.chain]||esc(x.chain))+'</td><td class="mono">'+pf(x.price)+'</td><td class="mono">'+pc(x.chg)+'</td><td class="mono">'+mk(x.liq)+'</td><td class="mono">'+mk(x.vol)+'</td><td class="mono">'+ago(x.t)+'</td></tr>'}).join(""):'<tr><td colspan="7" style="text-align:center;color:#888">No qualifying new launches right now — check back soon.</td></tr>'
+}
+function gt(n){return fetch("https://api.geckoterminal.com/api/v2/networks/"+n[0]+"/new_pools?include=base_token&page=1").then(function(r){if(!r.ok)throw new Error("GeckoTerminal "+r.status);return r.json()}).then(function(j){
+ var inc={};(j.included||[]).forEach(function(i){inc[i.id]=i.attributes});
+ return(j.data||[]).map(function(p){var a=p.attributes||{},rb=(p.relationships||{}).base_token,bt=(rb&&rb.data&&inc[rb.data.id])||{},nm=bt.name||String(a.name||"").split(" / ")[0];
+  return{id:n[0]+a.address,chain:n[1],name:nm,sym:bt.symbol||nm,price:+a.base_token_price_usd,chg:a.price_change_percentage?+a.price_change_percentage.h24:null,liq:+a.reserve_in_usd,vol:a.volume_usd?+a.volume_usd.h24:0,t:Date.parse(a.pool_created_at),img:(bt.image_url&&bt.image_url!="missing.png")?bt.image_url:"",url:"https://www.geckoterminal.com/"+n[0]+"/pools/"+a.address}})})}
+function ds(){
+ return fetch("https://api.dexscreener.com/token-profiles/latest/v1").then(function(r){if(!r.ok)throw new Error("DEX Screener "+r.status);return r.json()}).then(function(l){
+  var by={};l.forEach(function(t){if(!CL[t.chainId])return;(by[t.chainId]=by[t.chainId]||[]).push(t.tokenAddress)});
+  var ks=Object.keys(by);if(!ks.length)throw new Error("no tokens");
+  return Promise.all(ks.map(function(k){return fetch("https://api.dexscreener.com/tokens/v1/"+k+"/"+by[k].slice(0,30).join(",")).then(function(r){return r.ok?r.json():[]}).catch(function(){return[]})}))
+ }).then(function(arr){
+  var best={};arr.forEach(function(ps){(ps||[]).forEach(function(p){if(!p||!p.baseToken)return;var k=p.chainId+p.baseToken.address;if(!best[k]||((p.liquidity||{}).usd||0)>((best[k].liquidity||{}).usd||0))best[k]=p})});
+  return Object.keys(best).map(function(k){var p=best[k];return{id:k,chain:p.chainId,name:p.baseToken.name,sym:p.baseToken.symbol,price:+p.priceUsd,chg:(p.priceChange||{}).h24,liq:(p.liquidity||{}).usd,vol:(p.volume||{}).h24,t:p.pairCreatedAt||0,img:(p.info||{}).imageUrl||"",url:p.url||""}}).filter(function(x){return x.price>0&&x.t})})
+}
+function ll(){
+ Promise.all(GN.map(function(n){return gt(n).catch(function(e){LERR=String((e&&e.message)||e);return[]})})).then(function(a){
+  var o=[].concat.apply([],a).filter(function(x){return x.price>0&&x.t});if(!o.length)throw new Error(LERR||"empty");return o
+ }).catch(function(){return ds()}).then(function(out){
+  if(!out.length)throw new Error("empty");
+  out.sort(function(a,b){return b.t-a.t});out=out.slice(0,60);
+  var first=SEEN===null;if(first)SEEN={};
+  out.forEach(function(x){x.n=!first&&!SEEN[x.id];SEEN[x.id]=1});
+  LD=out;LDEMO=false;$("ls").textContent="● Live data · GeckoTerminal / DEX Screener · refreshes every 60s";lr();mdx();LD.forEach(function(x){x.n=false})
+ }).catch(function(e){
+  if(!LD.length){$("ls").textContent="Live feed could not load right now. Please refresh in a minute.";lr()}
+ })
+}
+lfb();ll();setInterval(ll,60000);setInterval(function(){if(LD.length)lr()},15000);
+function upr(){var o=Date.now()<OFFER_END;
+ Array.prototype.forEach.call(document.querySelectorAll(".pp"),function(e){e.textContent="$"+PR()});
+ Array.prototype.forEach.call(document.querySelectorAll(".pu"),function(e){e.textContent=PP()});
+ Array.prototype.forEach.call(document.querySelectorAll(".wp"),function(e){e.style.display=o?"":"none"});
+ var n=$("ofn");if(n)n.style.display=o?"":"none"}
+function ofc(){upr();var t=OFFER_END-Date.now(),b=$("ofr");if(t<=0){b.style.display="none";return}
+ var d=Math.floor(t/864e5),h=Math.floor(t%864e5/36e5),m=Math.floor(t%36e5/6e4),s=Math.floor(t%6e4/1e3),x=d+"d "+h+"h "+m+"m "+s+"s";
+ Array.prototype.forEach.call(b.querySelectorAll(".oc"),function(e){e.textContent=x})}
+ofc();setInterval(ofc,1000);
+rp();ral();loadVip();if(API)try{fetch(API+"/hit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({p:location.pathname,r:document.referrer})}).catch(function(){})}catch(x){}[["sl-tg","telegram"],["sl-x","x"],["sl-yt","youtube"]].forEach(function(p){var a=$(p[0]);if(!a)return;if(SOCIAL[p[1]]){a.href=SOCIAL[p[1]];a.target="_blank";a.rel="noopener"}else a.style.display="none"});cdw();setInterval(cdw,1000);tvLoad(cur);lm();setInterval(function(){lm(CURCAT)},60000);hsp();setInterval(hsp,300000);try{if(window.innerWidth<700)$("gdd").removeAttribute("open")}catch(e){}
+
+/* ===== Token Safety Checker (free 3/day, VIP unlimited) ===== */
+function tkLeft(){var d=new Date().toISOString().slice(0,10),o;try{o=JSON.parse(localStorage.getItem("tl_chk")||"{}")}catch(x){o={}}if(o.d!=d)o={d:d,n:0};return o}
+function tkRow(l,v,c){return'<div class="rr"><span>'+l+'</span><b class="'+c+'">'+esc(v)+'</b></div>'}
+function tkAuto(){var v=$("tca").value.trim(),c=$("tcn");if(/^0x/i.test(v)&&c.value=="solana")c.value="56";else if(/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(v)&&c.value!="solana")c.value="solana"}
+$("tca").addEventListener("input",tkAuto);
+async function tkCheck(){
+ var m=$("tcm"),r=$("tcr"),ch=$("tcn").value,sol=ch=="solana",a=$("tca").value.trim();r.innerHTML="";m.style.color="#f59e0b";
+ if(!sol)a=a.toLowerCase();
+ if(sol?!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(a):!/^0x[a-f0-9]{40}$/.test(a)){m.style.color="#ef4444";m.textContent=sol?"Enter a valid Solana token address.":"Enter a valid contract address (0x + 40 characters).";return}
+ var u=tkLeft();
+ if(!VIP&&u.n>=3){m.style.color="#ef4444";m.innerHTML='Free limit reached for today (3 checks). <a href="#" onclick="om(\'mv\');return false" style="text-decoration:underline">Get VIP for unlimited checks</a>';return}
+ m.textContent="Scanning...";$("tcb").disabled=true;
+ try{
+  var g=await fetch("https://api.gopluslabs.io/api/v1/"+(sol?"solana/token_security":"token_security/"+ch)+"?contract_addresses="+a).then(function(x){return x.json()});
+  var res=g&&g.result||{},t=res[a]||res[a.toLowerCase()]||res[Object.keys(res)[0]];
+  if(!t){m.style.color="#ef4444";m.textContent="No data found for this address on the selected chain.";return}
+  var d=null;try{var dj=await fetch("https://api.dexscreener.com/latest/dex/tokens/"+a).then(function(x){return x.json()});d=(dj.pairs||[]).sort(function(p,q){return((q.liquidity||{}).usd||0)-((p.liquidity||{}).usd||0)})[0]}catch(e){}
+  var o="",f=function(k){return t[k]=="1"},st=function(k){var v=t[k];return v&&typeof v=="object"?v.status=="1":v=="1"},pct=function(x){return(parseFloat(x||0)*100).toFixed(1)+"%"};
+  var nm=sol?((t.metadata||{}).name||"?")+" ("+((t.metadata||{}).symbol||"?")+")":(t.token_name||"?")+" ("+(t.token_symbol||"?")+")";
+  o+=tkRow("Token",nm,"");
+  if(sol){
+   o+=tkRow("Mint authority active (can create more)",st("mintable")?"Yes":"No",st("mintable")?"w":"g");
+   o+=tkRow("Freeze authority active (can freeze wallets)",st("freezable")?"Yes":"No",st("freezable")?"r":"g");
+   o+=tkRow("Can be closed by authority",st("closable")?"Yes":"No",st("closable")?"w":"g");
+   o+=tkRow("Balance can be changed by authority",t.balance_mutable_authority&&st("balance_mutable_authority")?"Yes":"No",t.balance_mutable_authority&&st("balance_mutable_authority")?"r":"g");
+   o+=tkRow("Not transferable",st("non_transferable")?"Yes":"No",st("non_transferable")?"r":"g");
+  }else{
+   o+=tkRow("Honeypot (cannot sell)",f("is_honeypot")?"YES - danger":t.is_honeypot=="0"?"No":"Unknown",f("is_honeypot")?"r":t.is_honeypot=="0"?"g":"w");
+   var bt=parseFloat(t.buy_tax||0),sx=parseFloat(t.sell_tax||0);
+   o+=tkRow("Buy / Sell tax",pct(t.buy_tax)+" / "+pct(t.sell_tax),Math.max(bt,sx)>.1?"r":Math.max(bt,sx)>.05?"w":"g");
+   o+=tkRow("Owner can mint new tokens",f("is_mintable")?"Yes":"No",f("is_mintable")?"w":"g");
+   o+=tkRow("Hidden owner / can reclaim ownership",(f("hidden_owner")||f("can_take_back_ownership"))?"Yes":"No",(f("hidden_owner")||f("can_take_back_ownership"))?"r":"g");
+   o+=tkRow("Contract source verified",f("is_open_source")?"Yes":"No",f("is_open_source")?"g":"w");
+   o+=tkRow("Trading can be paused",f("transfer_pausable")?"Yes":"No",f("transfer_pausable")?"w":"g");
+  }
+  var top=(t.holders||[]).slice(0,10).reduce(function(x,h){return x+parseFloat(h.percent||0)},0);
+  o+=tkRow("Holders",t.holder_count||"?","");
+  if(t.holders&&t.holders.length)o+=tkRow("Top 10 wallets hold",(top*100).toFixed(1)+"%",top>.5?"r":top>.3?"w":"g");
+  if(d){o+=tkRow("Liquidity",mk((d.liquidity||{}).usd),((d.liquidity||{}).usd||0)<1e4?"r":"g");o+=tkRow("24h volume",mk((d.volume||{}).h24),"");if(d.pairCreatedAt)o+=tkRow("Pair age",ago(d.pairCreatedAt),Date.now()-d.pairCreatedAt<864e5?"w":"g")}
+  r.innerHTML=o;m.textContent="";
+  if(!VIP){u.n++;try{localStorage.setItem("tl_chk",JSON.stringify(u))}catch(x){}}
+ }catch(e){m.style.color="#ef4444";m.textContent="Scan failed. Try again in a minute."}
+ finally{$("tcb").disabled=false}
+}
+/* ===== Sponsored placements =====
+ Add paid listings here: {name:"Project",tag:"BNB · DeFi",text:"One line",url:"https://..."}  */
+var SPONSORS=[];
+/* Exchange referral links (shown only when filled): {name:"Binance",url:"https://your-referral-link",text:"Spot and futures trading"} */
+var REFERRALS=[];
+/* Tax tool affiliate links (e.g. a crypto tax software you recommend), shown under the calculator: {name:"Koinly",url:"https://...",text:"Import trades and file faster"} */
+var TAXLINKS=[];
+/* Ad network banners (Coinzilla, A-ADS, Bitmedia...). Paste each network's banner code as a string, one per slot. Shown only to non-VIP visitors. */
+var ADS=["",""];
+/* Tips: your USDT receiving address for donations (use a different address from VIP payments if you can). Hidden when empty. */
+/* To keep tips separate, put a different 0x address instead of PAY_ADDRESS */
+/* Your Phantom (Solana) receiving address. Also set the same value as SOL_PAY_ADDRESS in the Worker. Hidden until set. */
+var SOL_PAY="";
+
+/* Your paid guide/course, sold on another platform (Gumroad, Payhip, Telegram...). Shown only when url is set. */
+var GUIDE={title:"",text:"",button:"Get the guide",url:""};
+function spr(){
+ var h=SPONSORS.filter(function(x){return/^https?:\/\//.test(x.url)}).map(function(x){return'<a class="spc" href="'+esc(x.url)+'" target="_blank" rel="sponsored noopener"><small>Sponsored · '+esc(x.tag)+'</small><b>'+esc(x.name)+'</b><p>'+esc(x.text)+'</p></a>'}).join("");
+ h+='<a class="spc" href="mailto:'+SUPPORT_EMAIL+'?subject='+encodeURIComponent("Sponsored listing on NovaCoin")+'"><small>Advertise</small><b>Your project here</b><p>Reach our community with a clearly marked sponsored slot. Email us for rates.</p></a>';
+ $("spg").innerHTML=h
+}
+spr();
+
+/* VIP plans selector */
+function plr(){if(window.uqr)setTimeout(uq,0);var o=Date.now()<OFFER_END;$("plg").innerHTML=PLANS.map(function(p){return'<button class="'+(p.id==PLAN?"on":"")+'" onclick="PLAN=\''+p.id+'\';plr();upr()">'+p.label+' · $'+(o?p.offer:p.regular)+'</button>'}).join("")}
+plr();upr();
+
+/* ===== Red Folder news (VIP) ===== */
+var NEWS=[];
+function ln(){if(!API||!TOK)return;api("/news",{headers:{Authorization:"Bearer "+TOK}}).then(function(j){NEWS=j.events||[];nr()}).catch(function(){})}
+function nr(){
+ var el=$("nw");if(!el)return;
+ if(!VIP){el.innerHTML='<div style="text-align:center;padding:16px"><div style="font-size:28px">🔒</div><b>VIP members only</b><p style="color:var(--mu);margin:6px 0 12px">Live red-folder events with countdown, forecast and previous values.</p><button class="btn bp" onclick="om(\'mv\')">Unlock VIP</button></div>';return}
+ var now=Date.now(),ev=NEWS.filter(function(x){return x.time>now-3*36e5&&x.time<now+7*864e5});
+ if(!ev.length){el.innerHTML='<div style="color:var(--mu);padding:10px">No red-folder events in the next 7 days.</div>';return}
+ el.innerHTML=ev.map(function(x){
+  var d=x.time-now,st;
+  if(d>0){var m=Math.floor(d/6e4);st=m>=2880?"in "+Math.floor(m/1440)+"d":m>=60?"in "+Math.floor(m/60)+"h "+(m%60)+"m":"in "+m+"m"}else st=d>-18e5?'<span class="lv">LIVE</span>':"done";
+  var t=new Date(x.time).toLocaleString([],{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  var sub=esc(t)+(x.country?" · "+esc(x.country):"")+(x.forecast||x.previous?" · Forecast "+esc(x.forecast||"-")+" · Previous "+esc(x.previous||"-"):"")+(x.note?" · "+esc(x.note):"");
+  return'<div class="nr"><i></i><div><b>'+esc(x.title)+'</b>'+(x.src=="special"?'<span class="sp">SPECIAL</span>':"")+'<small>'+sub+'</small></div><em>'+st+'</em></div>'}).join("")
+}
+nr();setInterval(nr,30000);setInterval(ln,300000);
+/* Terms text follows the plans */
+(function(){var t=$("trm2");if(t)t.innerHTML="<b>2. Plans and Christmas offer 🎄.</b> VIP plans (paid in INR by UPI): "+PLANS.map(function(p){return p.label+" $"+p.offer}).join(", ")+" during the Christmas offer 🎄, which ends on Jan 1. Regular prices after that: "+PLANS.map(function(p){return p.label+" $"+p.regular}).join(", ")+". Every plan includes the VIP coin list, coin names in alerts, unlimited Token Safety Checks and live Red Folder news. Paying again before your VIP ends adds the new days on top of the remaining ones."})();
+
+function rfr(){
+ var l=REFERRALS.filter(function(x){return/^https?:\/\//.test(x.url)});
+ if(l.length){$("partners").style.display="";$("nvp").style.display="";$("rfg").innerHTML=l.map(function(x){return'<a class="spc" href="'+esc(x.url)+'" target="_blank" rel="sponsored noopener"><small>Referral link</small><b>'+esc(x.name)+'</b><p>'+esc(x.text)+'</p></a>'}).join("")}
+ if(GUIDE.title&&/^https?:\/\//.test(GUIDE.url)){$("learn").style.display="";$("nvl").style.display="";$("gt").textContent=GUIDE.title;$("gx").textContent=GUIDE.text;$("gb").textContent=GUIDE.button||"Get the guide";$("gb").href=GUIDE.url}
+}
+rfr();
+/* Telegram alerts (VIP) */
+function tgr(){return;var e=$("tgb");e.innerHTML=VIP&&API?'<button class="btn bw" onclick="tgl()">📲 Get alerts on Telegram</button> <span id="tgm" style="color:var(--mu);font-size:12px"></span>':""}
+function tgl(){var m=$("tgm");m.textContent="Opening Telegram...";api("/tg/link",{method:"POST",headers:{Authorization:"Bearer "+TOK}}).then(function(j){m.textContent="Tap Start in Telegram to finish.";window.open(j.url,"_blank")}).catch(function(e){m.style.color="#ef4444";m.textContent=(e&&e.error)||"Could not start Telegram link."})}
+
+/* ===== India crypto tax calculator ===== */
+function txAdd(){var d=document.createElement("div");d.className="txr";d.innerHTML='<input inputmode="decimal" placeholder="Sale value" oninput="txCalc()"><input inputmode="decimal" placeholder="Buy cost" oninput="txCalc()"><button class="btn bg" onclick="this.parentNode.remove();txCalc()" aria-label="Remove">✕</button>';$("txs").appendChild(d)}
+function inr(n){return"₹"+Math.round(n).toLocaleString("en-IN")}
+function txCalc(){
+ var rows=$("txs").children,sale=0,gain=0,n=0;
+ for(var i=0;i<rows.length;i++){var v=rows[i].children,a=parseFloat(v[0].value)||0,b=parseFloat(v[1].value)||0;if(!a&&!b)continue;n++;sale+=a;gain+=Math.max(0,a-b)}
+ if(!n){$("txo").innerHTML="";return}
+ var tax=gain*.3,cess=tax*.04,tot=tax+cess,td=$("txd").value.trim()===""?sale*.01:(parseFloat($("txd").value)||0),net=tot-td;
+ $("txo").innerHTML=tkRow("Total sale value",inr(sale),"")+tkRow("Taxable gain (losses count as zero)",inr(gain),"")+tkRow("Tax at 30%",inr(tax),"")+tkRow("Cess at 4%",inr(cess),"")+tkRow("Total tax",inr(tot),"w")+tkRow("TDS credit",inr(td),"")+tkRow(net>=0?"Balance to pay":"Refund claimable",inr(Math.abs(net)),net>=0?"r":"g")
+}
+txAdd();
+(function(){var l=TAXLINKS.filter(function(x){return/^https?:\/\//.test(x.url)});$("txl").innerHTML=l.map(function(x){return'<a class="spc" href="'+esc(x.url)+'" target="_blank" rel="sponsored noopener"><small>Referral link</small><b>'+esc(x.name)+'</b><p>'+esc(x.text)+'</p></a>'}).join("")})();
+/* ===== Ads (non-VIP only) ===== */
+function adr(){
+ Array.prototype.forEach.call(document.querySelectorAll(".adslot"),function(el){
+  var h=ADS[+el.dataset.i]||"";el.innerHTML="";
+  if(VIP||!h)return;
+  var box=document.createElement("div");box.innerHTML=h;
+  var sc=[].slice.call(box.querySelectorAll("script"));sc.forEach(function(x){x.remove()});
+  el.innerHTML='<small>Advertisement</small>';el.appendChild(box);
+  sc.forEach(function(o){var n=document.createElement("script");[].slice.call(o.attributes).forEach(function(a){n.setAttribute(a.name,a.value)});n.text=o.text;box.appendChild(n)})
+ })
+}
+adr();
+/* ===== Solana (Phantom) payment ===== */
+
+function scp(){try{navigator.clipboard.writeText(SOL_PAY);$("sm3").style.color="#22c55e";$("sm3").textContent="Address copied"}catch(e){}}
+function spay(){
+ var m=$("sm3"),e=$("ve").value.trim(),t=$("svt").value.trim();m.style.color="#f59e0b";
+ if(!/^\S+@\S+\.\S+$/.test(e)||!/^[1-9A-HJ-NP-Za-km-z]{80,90}$/.test(t)){m.style.color="#ef4444";m.textContent="Enter your email above and the full transaction signature.";return}
+ m.textContent="Verifying payment on-chain...";
+ (async function(){
+ var sig;
+ try{
+  var w=window.solana;await w.connect();
+  var r=await w.signMessage(new TextEncoder().encode("NovaCoin VIP\nTXID: "+t+"\nEmail: "+e.toLowerCase()),"utf8");
+  sig=btoa(String.fromCharCode.apply(null,r.signature));
+ }catch(x){m.style.color="#ef4444";m.textContent="Open this site in Phantom, with the wallet that paid, and sign. Do not pay again.";return}
+ api("/verify-sol",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({txid:t,email:e,sig:sig})}).then(function(j){TOK=j.token;try{localStorage.setItem("tl_tok",TOK)}catch(x){}m.style.color="#22c55e";m.textContent="VIP unlocked! 🎉";loadVip();setTimeout(function(){cm("mv");location.hash="#picks"},1200)}).catch(function(x){m.style.color="#ef4444";m.textContent=(x&&x.error)||"Verification failed. Try again in a minute."})
+ })()
+}
+function vsend(){
+ var m=$("vst"),e=$("ve").value.trim(),t=$("vmsg").value.trim();
+ if(!/^\S+@\S+\.\S+$/.test(e)||!t){m.style.color="#ef4444";m.textContent="Enter your email above and a message.";return}
+ location.href="mailto:"+SUPPORT_EMAIL+"?subject="+encodeURIComponent("NovaCoin VIP request")+"&body="+encodeURIComponent("Email: "+e+"\nPlan: "+PCUR().label+"\n\n"+t);
+ m.style.color="#f59e0b";m.textContent="Your email app should open. Press Send there.";
+}
+function vunlock(){
+ var m=$("vst"),e=$("ve").value.trim(),r=$("vref").value.trim(),u=/^\\d{12}$/.test(r);
+ m.style.color="#ef4444";
+ if(!/^\S+@\S+\.\S+$/.test(e)||!u){m.textContent="Enter your email above and a valid 12-digit UTR.";return}
+ if(!API){m.textContent="Not set up yet. Please email "+SUPPORT_EMAIL+".";return}
+ api(u?"/upi":"/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(u?{utr:r,email:e,days:PCUR().days}:{txid:r,email:e})}).then(function(j){
+  if(!j.token){m.style.color="#f59e0b";m.textContent="Received. Waiting for approval.";return}
+  TOK=j.token;try{localStorage.setItem("tl_tok",TOK)}catch(x){}m.style.color="#22c55e";m.textContent="VIP unlocked!";loadVip();
+ }).catch(function(x){m.textContent=(x&&x.error)||"Could not check. Try again."});
+}
+/* ===== UPI (checked by hand) ===== */
+var UPI_ID="kalilinux4835-1@okaxis",UPI_NAME="NovaCoin",INR_RATE=92; /* UPI_ID: your merchant UPI ID. INR_RATE: rupees per 1 USD, keep the same as in worker.js */
+function uq(){
+ if(!UPI_ID)return;$("upib").style.display="";
+ var a=Math.round(PP()*INR_RATE),l="upi://pay?pa="+encodeURIComponent(UPI_ID)+"&pn="+encodeURIComponent(UPI_NAME)+"&am="+a+"&cu=INR&tn="+encodeURIComponent("VIP "+PCUR().label);
+ $("upa").textContent="₹"+a+" · "+UPI_ID;$("upl").href=l;
+ 
+}
+function usend(){
+ var m=$("um"),e=$("ve").value.trim(),u=$("utr").value.trim();
+ if(!/^\S+@\S+\.\S+$/.test(e)||!/^\d{12}$/.test(u)){m.style.color="#ef4444";m.textContent="Enter your email above and the 12-digit UTR.";return}
+ if(!API){m.style.color="#f59e0b";m.textContent="Please email your UTR to "+SUPPORT_EMAIL+".";return}
+ m.style.color="#f59e0b";m.textContent="Checking...";
+ api("/upi",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({utr:u,email:e,days:PCUR().days})}).then(function(j){
+  if(!j.token){m.textContent="Received. We will check the payment and approve it. Do not pay again.";return}
+  TOK=j.token;try{localStorage.setItem("tl_tok",TOK)}catch(x){}m.style.color="#22c55e";m.textContent="VIP unlocked! 🎉";loadVip()
+ }).catch(function(x){m.style.color="#ef4444";m.textContent=(x&&x.error)||"Could not send. Try again. Do not pay again."})
+}
+window.uqr=1;uq();
+/* ===== Donate ===== */
+function dcp(){var m=$("dm");try{navigator.clipboard.writeText(UPI_ID);m.textContent="UPI ID copied. Thank you!"}catch(e){m.textContent=UPI_ID}}
+</script>
+<script>document.addEventListener("gesturestart",function(e){e.preventDefault()},{passive:false});
+setInterval(function(){if(TOK&&!document.hidden)loadVip()},300000);
+</script>
+</body>
+</html>
